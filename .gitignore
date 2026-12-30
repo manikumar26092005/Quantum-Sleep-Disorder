@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+staticfiles/
+db.sqlite3
+.env
+.env.*
+requirements-backup.txt
+settings_backup.py
+.vscode/

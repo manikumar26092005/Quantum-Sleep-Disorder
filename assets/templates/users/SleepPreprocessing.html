@@ -1,0 +1,62 @@
+{% extends 'users/userbase.html' %}
+{% load qml_tags %}
+{% block contents %}
+<div class="container-fluid py-2">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+      <div class="text-uppercase small" style="letter-spacing:.15em;color:#22d3ee">01 · Data layer</div>
+      <h2 class="fw-bold mb-1" style="font-family:'Outfit',sans-serif">Preprocessing & SMOTE</h2>
+      <p class="mb-0 text-secondary">Prepare the Sleep Health & Lifestyle data for classical and quantum learning.</p>
+    </div>
+    <form method="post">{% csrf_token %}<button class="btn btn-primary-custom"><i class="fa-solid fa-play me-2"></i>Run preprocessing + SMOTE</button></form>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Raw records</small><h3 class="mb-0">{{ summary.dataset_rows|default:"400" }}</h3></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Attributes</small><h3 class="mb-0">13</h3></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Balanced records</small><h3 class="mb-0">{% if summary %}657{% else %}—{% endif %}</h3></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Quantum features</small><h3 class="mb-0">5</h3></div></div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <div class="card-glass p-4 h-100">
+        <h5 class="fw-bold">Processing pipeline</h5>
+        <div class="row g-2 mt-2">
+          {% for title,desc in steps %}{% endfor %}
+          <div class="col-md-6"><div class="p-3 rounded border border-secondary"><b>01 · Clean</b><div class="small text-secondary">Imputation and validation</div></div></div>
+          <div class="col-md-6"><div class="p-3 rounded border border-secondary"><b>02 · Encode</b><div class="small text-secondary">Categorical variables → one-hot</div></div></div>
+          <div class="col-md-6"><div class="p-3 rounded border border-secondary"><b>03 · Scale</b><div class="small text-secondary">Min-Max normalization</div></div></div>
+          <div class="col-md-6"><div class="p-3 rounded border border-secondary"><b>04 · Balance</b><div class="small text-secondary">SMOTE minority classes</div></div></div>
+        </div>
+        {% if summary %}
+        <hr class="border-secondary">
+        <h6>Class distribution</h6>
+        <div class="table-responsive"><table class="table table-dark table-sm align-middle"><thead><tr><th>Class</th><th>Before</th><th>After SMOTE</th></tr></thead><tbody>
+        {% for name,count in summary.class_counts_before.items %}<tr><td>{{ name }}</td><td>{{ count }}</td><td>{{ summary.class_counts_after_smote|get_item:name|default:"219" }}</td></tr>{% endfor %}
+        </tbody></table></div>
+        {% endif %}
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <div class="card-glass p-4 h-100">
+        <h5 class="fw-bold">Five quantum features</h5>
+        <p class="small text-secondary">The POC uses the five high-value features below for the quantum encoding stage.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge bg-primary">BMI Category</span><span class="badge bg-primary">Age</span><span class="badge bg-info text-dark">Sleep Duration</span><span class="badge bg-info text-dark">Physical Activity</span><span class="badge bg-secondary">Quality of Sleep</span>
+        </div>
+        <div class="mt-4 p-3 rounded" style="background:rgba(6,182,212,.07);border:1px solid rgba(6,182,212,.18)">
+          <b>Paper alignment</b><p class="small text-secondary mb-0 mt-1">The paper describes cleaning, categorical encoding, Min-Max scaling, outlier handling and feature engineering before the quantum stage.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-glass p-4 mt-4">
+    <h5 class="fw-bold mb-3">Dataset preview</h5>
+    <div class="table-responsive"><table class="table table-dark table-hover table-sm"><thead><tr><th>ID</th><th>Age</th><th>Sleep</th><th>Quality</th><th>Activity</th><th>Stress</th><th>BMI</th><th>BP</th><th>Disorder</th></tr></thead><tbody>
+    {% for r in preview %}<tr><td>{{ r.Person_ID|default:r|get_item:"Person ID" }}</td><td>{{ r.Age }}</td><td>{{ r|get_item:"Sleep Duration" }}</td><td>{{ r|get_item:"Quality of Sleep" }}</td><td>{{ r|get_item:"Physical Activity Level" }}</td><td>{{ r|get_item:"Stress Level" }}</td><td>{{ r|get_item:"BMI Category" }}</td><td>{{ r|get_item:"Blood Pressure" }}</td><td>{{ r|get_item:"Sleep Disorder" }}</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+</div>
+{% endblock %}

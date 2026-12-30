@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block contents %}
+<section class="auth-page admin-auth">
+    <div class="container">
+        <div class="auth-shell">
+            <div class="auth-intro admin-intro">
+                <div class="admin-badge"><i class="fa-solid fa-shield-halved"></i> Administration</div>
+                <h1>Model Governance Center</h1>
+                <p>Manage research access and oversee the sleep-disorder prediction workflow across datasets, trained models, prediction results, and system records.</p>
+
+                <div class="admin-console">
+                    <div class="console-header"><span>System overview</span><span class="secure-tag"><i class="fa-solid fa-lock"></i> Protected</span></div>
+                    <div class="console-row"><span><i class="fa-solid fa-circle-check"></i> Authentication module</span><strong>Ready</strong></div>
+                    <div class="console-row"><span><i class="fa-solid fa-circle-check"></i> Dataset management</span><strong>Ready</strong></div>
+                    <div class="console-row"><span><i class="fa-solid fa-circle-check"></i> VQC / QSVM execution</span><strong>Ready</strong></div>
+                    <div class="console-row"><span><i class="fa-solid fa-circle-check"></i> Prediction engine</span><strong>Ready</strong></div>
+                </div>
+
+                <div class="admin-quote"><i class="fa-solid fa-quote-left"></i><span>Quantum workloads remain isolated from the application interface in the paper's layered architecture.</span></div>
+            </div>
+
+            <div class="auth-form-panel">
+                <div class="form-heading">
+                    <span class="form-icon danger"><i class="fa-solid fa-user-shield"></i></span>
+                    <div>
+                        <span class="section-kicker">Restricted area</span>
+                        <h2>Administrator sign in</h2>
+                        <p>Authenticate to open governance controls.</p>
+                    </div>
+                </div>
+
+                <form action="{% url 'AdminLoginCheck' %}" method="POST">
+                    {% csrf_token %}
+                    <div class="field-block">
+                        <label for="loginid">Admin ID</label>
+                        <div class="input-shell"><i class="fa-solid fa-id-badge"></i><input type="text" id="loginid" name="loginid" placeholder="Enter administrator ID" required></div>
+                    </div>
+
+                    <div class="field-block">
+                        <label for="pswd">Password</label>
+                        <div class="input-shell"><i class="fa-solid fa-key"></i><input type="password" id="pswd" name="pswd" placeholder="Enter administrator password" required></div>
+                    </div>
+
+                    {% if messages %}
+                        {% for message in messages %}
+                            <div class="inline-alert"><i class="fa-solid fa-triangle-exclamation"></i>{{ message }}</div>
+                        {% endfor %}
+                    {% endif %}
+
+                    <div class="d-grid gap-2 mt-4">
+                        <button class="btn btn-admin btn-lg" type="submit"><i class="fa-solid fa-shield-halved me-2"></i>Authenticate</button>
+                        <button class="btn btn-soft btn-lg" type="reset"><i class="fa-solid fa-rotate-left me-2"></i>Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

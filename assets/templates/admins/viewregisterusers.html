@@ -1,0 +1,62 @@
+{% extends 'admins/adminbase.html' %}
+{% load static %}
+{% block contents %}
+<div class="animate-fade-in">
+    <div class="d-flex align-items-end justify-content-between gap-3 mb-4">
+        <div>
+            <div class="eyebrow mb-2">Research access</div>
+            <h1 class="page-title">Researcher Accounts</h1>
+            <p class="muted mb-0 mt-2" style="font-size:.85rem;">Manage the users who access the sleep-disorder dataset, training and prediction workflow.</p>
+        </div>
+        <div class="chip"><i class="fa-solid fa-database"></i> {{ data|length }} registered</div>
+    </div>
+
+    <div class="glass-card p-3 p-lg-4 animate-slide-up">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+            <div><div class="section-title">Registered researchers</div><div class="section-sub">Account activation status</div></div>
+            <span class="chip"><i class="fa-solid fa-circle" style="font-size:.45rem;color:#4ade80"></i> Live</span>
+        </div>
+
+        <div style="overflow-x:auto">
+            <table class="data-table" style="min-width:900px">
+                <thead><tr>
+                    <th>#</th><th>Researcher</th><th>Login ID</th><th>Mobile</th><th>Email</th><th>Locality</th><th>Status</th><th style="text-align:center">Action</th>
+                </tr></thead>
+                <tbody>
+                {% for i in data %}
+                <tr>
+                    <td style="color:#61718a">{{ forloop.counter }}</td>
+                    <td><div class="d-flex align-items-center gap-2">
+                        <div style="width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,rgba(72,217,255,.12),rgba(155,123,255,.14));display:flex;align-items:center;justify-content:center;color:var(--cyan)"><i class="fa-solid fa-user"></i></div>
+                        <div><div style="font-weight:700;color:#e7f0fb">{{ i.name }}</div><div style="font-size:.65rem;color:#64748b">Research account</div></div>
+                    </div></td>
+                    <td><span style="font-family:ui-monospace,monospace;color:#9fb0c7">{{ i.loginid }}</span></td>
+                    <td>{{ i.mobile }}</td><td>{{ i.email }}</td><td>{{ i.locality }}</td>
+                    <td>{% if i.status == "waiting" %}<span class="status waiting"><i class="fa-solid fa-clock"></i> Waiting</span>{% else %}<span class="status active"><i class="fa-solid fa-check"></i> Activated</span>{% endif %}</td>
+                    <td style="text-align:center">
+                        {% if i.status == "waiting" %}
+                        <a href="/ActivaUsers/?uid={{ i.id }}" class="btn-quantum"><i class="fa-solid fa-user-check me-1"></i>Activate</a>
+                        {% else %}
+                        <button disabled class="btn-quantum" style="opacity:.45;cursor:not-allowed"><i class="fa-solid fa-circle-check me-1"></i>Active</button>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% empty %}
+                <tr><td colspan="8" style="text-align:center;padding:4.5rem 1rem">
+                    <div style="width:62px;height:62px;border-radius:18px;margin:0 auto 1rem;background:rgba(72,217,255,.05);display:flex;align-items:center;justify-content:center;color:#40516a;font-size:1.4rem"><i class="fa-solid fa-users-slash"></i></div>
+                    <div style="font-weight:800;color:#9aa9bd">No researcher accounts</div>
+                    <div class="section-sub mt-1">No registered users are available yet.</div>
+                </td></tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="row g-3 mt-1">
+        <div class="col-md-4"><div class="feature-box"><div class="feature-icon"><i class="fa-solid fa-user-lock"></i></div><strong style="display:block;margin-top:.75rem;font-size:.8rem">Controlled access</strong><div class="section-sub mt-1">Administrator activation controls who can enter the research workflow.</div></div></div>
+        <div class="col-md-4"><div class="feature-box"><div class="feature-icon"><i class="fa-solid fa-file-waveform"></i></div><strong style="display:block;margin-top:.75rem;font-size:.8rem">Research data</strong><div class="section-sub mt-1">The paper's workflow includes raw and preprocessed datasets, trained models and prediction results.</div></div></div>
+        <div class="col-md-4"><div class="feature-box"><div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div><strong style="display:block;margin-top:.75rem;font-size:.8rem">Admin oversight</strong><div class="section-sub mt-1">Keep account administration separate from the model-training and prediction layers.</div></div></div>
+    </div>
+</div>
+{% endblock %}

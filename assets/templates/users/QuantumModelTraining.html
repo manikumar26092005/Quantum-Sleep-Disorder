@@ -1,0 +1,26 @@
+{% extends 'users/userbase.html' %}
+{% load qml_tags %}
+{% block contents %}
+<div class="container-fluid py-2">
+  <div class="mb-4"><div class="text-uppercase small" style="letter-spacing:.15em;color:#a78bfa">02 · Quantum layer</div><h2 class="fw-bold mb-1" style="font-family:'Outfit',sans-serif">VQC & QSVC Training</h2><p class="text-secondary mb-0">Train the quantum classifiers locally using a 5-qubit feature map.</p></div>
+  <div class="card-glass p-4 mb-4" style="border-color:rgba(124,58,237,.3)">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8"><h5 class="fw-bold">Quantum training POC</h5><p class="text-secondary mb-2">The complete SMOTE dataset remains available for analysis. To keep browser-based quantum simulation practical, this POC selects 40 samples per class (120 total) for QSVC/VQC circuit training.</p><div class="d-flex gap-2 flex-wrap"><span class="badge bg-secondary">5 qubits</span><span class="badge bg-secondary">3 classes</span><span class="badge bg-secondary">120 quantum samples</span><span class="badge bg-secondary">StatevectorSampler</span></div></div>
+      <div class="col-lg-4 text-lg-end"><form method="post">{% csrf_token %}<button class="btn btn-primary-custom btn-lg"><i class="fa-solid fa-atom me-2"></i>Train Quantum Models</button></form></div>
+    </div>
+  </div>
+  {% if result %}
+  <div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Classical SVM</small><h3>{{ result.classical_baseline_accuracy|floatformat:4 }}</h3><small class="text-secondary">POC test accuracy</small></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">QSVC</small><h3 style="color:#22d3ee">{{ result.qsvc_accuracy|default:"—"|floatformat:4 }}</h3><small class="text-secondary">quantum-kernel accuracy</small></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">VQC</small><h3 style="color:#a78bfa">{{ result.vqc_accuracy|default:"—"|floatformat:4 }}</h3><small class="text-secondary">variational accuracy</small></div></div>
+    <div class="col-md-3"><div class="card-glass p-3"><small class="text-secondary">Paper benchmark</small><h3>81.00%</h3><small class="text-secondary">reported QSVC accuracy</small></div></div>
+  </div>
+  {% endif %}
+  <div class="row g-4">
+    <div class="col-lg-6"><div class="card-glass p-4 h-100"><h5 class="fw-bold">Quantum feature map</h5><ol class="text-secondary"><li>Normalize five classical features.</li><li>Apply H + RY angle encoding.</li><li>Add nearest-neighbour CZ entanglement.</li><li>Apply Pauli-style interaction phase.</li><li>Use state fidelity as the QSVC kernel.</li></ol></div></div>
+    <div class="col-lg-6"><div class="card-glass p-4 h-100"><h5 class="fw-bold">Model stack</h5><div class="p-3 rounded mb-2" style="background:rgba(37,99,235,.08)"><b>Classical SVM</b><div class="small text-secondary">RBF kernel baseline</div></div><div class="p-3 rounded mb-2" style="background:rgba(6,182,212,.08)"><b>QSVC</b><div class="small text-secondary">FidelityQuantumKernel + SVC decision boundary</div></div><div class="p-3 rounded" style="background:rgba(124,58,237,.08)"><b>VQC</b><div class="small text-secondary">5-qubit variational circuit, 3-class output</div></div></div></div>
+  </div>
+  <div class="card-glass p-4 mt-4"><h5 class="fw-bold">Paper benchmark vs local POC</h5><table class="table table-dark"><thead><tr><th>Model</th><th>Paper</th><th>Local POC</th></tr></thead><tbody><tr><td>Classical SVM</td><td>72.73%</td><td>{% if result %}{{ result.classical_baseline_accuracy|floatformat:2 }}%{% else %}—{% endif %}</td></tr><tr><td>Optimized QSVC</td><td>81.00%</td><td>{% if result.qsvc_accuracy %}{{ result.qsvc_accuracy|floatformat:2 }}%{% else %}—{% endif %}</td></tr></tbody></table></div>
+</div>
+{% endblock %}

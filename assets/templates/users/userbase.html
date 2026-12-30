@@ -1,0 +1,163 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quantum Sleep Research | Researcher Workspace</title>
+    <meta name="description" content="Quantum-enhanced sleep disorder prediction research workspace">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+    <style>
+        :root {
+            --q-bg: #07111f;
+            --q-panel: #0b1728;
+            --q-panel-2: #0f1d31;
+            --q-border: rgba(103, 232, 249, .14);
+            --q-text: #eef6ff;
+            --q-muted: #8ea4bd;
+            --q-cyan: #22d3ee;
+            --q-blue: #38bdf8;
+            --q-violet: #a78bfa;
+            --q-green: #34d399;
+            --q-amber: #fbbf24;
+        }
+        * { box-sizing: border-box; }
+        body { margin:0; background:var(--q-bg); color:var(--q-text); font-family:'Inter',sans-serif; }
+        .workspace-root { display:flex; min-height:100vh; background:
+            radial-gradient(circle at 80% 5%, rgba(34,211,238,.08), transparent 28%),
+            radial-gradient(circle at 20% 90%, rgba(124,58,237,.08), transparent 30%),
+            var(--q-bg); }
+        .workspace-sidebar { width:260px; background:rgba(5,12,24,.96); border-right:1px solid var(--q-border);
+            display:flex; flex-direction:column; position:fixed; inset:0 auto 0 0; z-index:1000; transition:transform .3s ease; }
+        .sidebar-brand { padding:1.35rem 1.5rem; border-bottom:1px solid var(--q-border); display:flex; align-items:center; gap:.75rem; }
+        .sidebar-brand-icon { width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+            color:#fff;font-size:1.1rem;background:linear-gradient(135deg,#06b6d4,#7c3aed);box-shadow:0 0 25px rgba(34,211,238,.18); }
+        .sidebar-brand-text { font-family:'Outfit',sans-serif;font-weight:700;font-size:1rem;color:#f8fbff;line-height:1.2; }
+        .sidebar-brand-text small { display:block;font-size:.68rem;font-weight:400;color:var(--q-muted);margin-top:2px; }
+        .sidebar-user-pill { margin:1rem 1.25rem;background:rgba(34,211,238,.06);border:1px solid var(--q-border);border-radius:12px;padding:.75rem 1rem; }
+        .sidebar-nav { flex:1;overflow-y:auto;padding:1.25rem; }
+        .sidebar-section-label { font-size:.63rem;text-transform:uppercase;letter-spacing:.12em;color:#6f849c;font-weight:700;padding:0 .5rem;margin:1rem 0 .5rem; }
+        .sidebar-section-label:first-child { margin-top:0; }
+        .sidebar-nav-link { display:flex;align-items:center;gap:.75rem;padding:.67rem 1rem;color:#8ea4bd;text-decoration:none;border-radius:9px;font-size:.88rem;font-weight:500;transition:.2s;margin-bottom:.15rem; }
+        .sidebar-nav-link:hover { color:#f8fbff;background:rgba(255,255,255,.045); }
+        .sidebar-nav-link.active { color:#fff;background:linear-gradient(90deg,rgba(34,211,238,.14),rgba(124,58,237,.10));border:1px solid rgba(34,211,238,.18); }
+        .sidebar-nav-link i { width:18px;text-align:center;font-size:.92rem; }
+        .sidebar-footer { padding:1.25rem;border-top:1px solid var(--q-border); }
+        .workspace-main { margin-left:260px;flex:1;display:flex;flex-direction:column;min-height:100vh; }
+        .workspace-topbar { background:rgba(5,12,24,.88);border-bottom:1px solid var(--q-border);backdrop-filter:blur(14px);
+            padding:.85rem 2.2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:900; }
+        .topbar-breadcrumb { display:flex;align-items:center;gap:.55rem;color:var(--q-muted);font-size:.84rem; }
+        .topbar-breadcrumb span:last-child { color:#edf7ff; }
+        .topbar-actions { display:flex;align-items:center;gap:1rem; }
+        .workspace-content { flex:1;padding:2rem 2.5rem;background:transparent; }
+        .workspace-footer { background:rgba(5,12,24,.9);border-top:1px solid var(--q-border);padding:1rem 2.5rem;color:#71879e;font-size:.78rem;display:flex;align-items:center;justify-content:space-between; }
+        .sidebar-toggle { display:none;background:none;border:none;color:#f8fbff;font-size:1.25rem;cursor:pointer;padding:.5rem; }
+        @media (max-width:992px) {
+            .workspace-sidebar{transform:translateX(-100%)} .workspace-sidebar.open{transform:translateX(0)}
+            .workspace-main{margin-left:0}.sidebar-toggle{display:block}.workspace-content{padding:1.35rem}
+            .workspace-footer{padding:1rem 1.35rem;gap:1rem;flex-direction:column;align-items:flex-start}
+        }
+    </style>
+</head>
+<body>
+<div class="workspace-root">
+    <aside class="workspace-sidebar" id="workspaceSidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-brand-icon"><i class="fa-solid fa-atom"></i></div>
+            <div class="sidebar-brand-text">Quantum Sleep Research<small>Researcher Workspace</small></div>
+        </div>
+        <div class="sidebar-user-pill">
+            <div class="d-flex align-items-center gap-2">
+                <div style="width:32px;height:32px;background:linear-gradient(135deg,#7C3AED,#06B6D4);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                    <i class="fa-solid fa-user" style="font-size:.8rem;color:#fff;"></i>
+                </div>
+                <div>
+                    <div style="font-size:.8rem;font-weight:600;color:#F8FAFC;">{{ request.session.loggeduser|default:"Researcher" }}</div>
+                    <div style="font-size:.7rem;color:#8ea4bd;">Sleep Disorder Research</div>
+                </div>
+            </div>
+        </div>
+        <!-- Navigation -->
+        <nav class="sidebar-nav">
+            <div class="sidebar-section-label">Workspace</div>
+
+            <a class="sidebar-nav-link {% if request.resolver_match.url_name == 'UserHome' %}active{% endif %}"
+               href="{% url 'UserHome' %}">
+                <i class="fa-solid fa-gauge-high"></i> Dashboard
+            </a>
+
+            <div class="sidebar-section-label">Research Modules</div>
+
+<!-- Add inside the existing "Research Modules" section of users/userbase.html -->
+<a class="sidebar-nav-link {% if request.resolver_match.url_name == 'SleepPreprocessing' %}active{% endif %}"
+   href="{% url 'SleepPreprocessing' %}">
+    <i class="fa-solid fa-filter"></i> Preprocessing & SMOTE
+</a>
+
+<a class="sidebar-nav-link {% if request.resolver_match.url_name == 'QuantumModelTraining' %}active{% endif %}"
+   href="{% url 'QuantumModelTraining' %}">
+    <i class="fa-solid fa-atom"></i> VQC / QSVC Training
+</a>
+
+<a class="sidebar-nav-link {% if request.resolver_match.url_name == 'SleepPrediction' %}active{% endif %}"
+   href="{% url 'SleepPrediction' %}">
+    <i class="fa-solid fa-bed"></i> Sleep Prediction
+</a>
+
+            <div class="sidebar-section-label">Account</div>
+
+            <a class="sidebar-nav-link" href="{% url 'index' %}">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div style="display:flex;align-items:center;gap:.5rem;">
+                <span style="width:8px;height:8px;background:#34d399;border-radius:50%;display:inline-block;box-shadow:0 0 10px rgba(52,211,153,.6);"></span>
+                <span style="font-size:.75rem;color:#8ea4bd;">Research Workspace Online</span>
+            </div>
+            <span style="font-size:.68rem;color:#526980;">Hybrid Quantum-Classical Study</span>
+        </div>
+    </aside>
+    <div class="workspace-main">
+        <div class="workspace-topbar">
+            <div class="d-flex align-items-center gap-3">
+                <button class="sidebar-toggle" onclick="document.getElementById('workspaceSidebar').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
+                <div class="topbar-breadcrumb"><i class="fa-solid fa-wave-square" style="color:#22d3ee;"></i><span>/</span><span>Quantum Sleep Disorder Research</span></div>
+            </div>
+            <div class="topbar-actions">
+                <div style="background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.18);border-radius:999px;padding:.35rem .75rem;font-size:.72rem;color:#6ee7b7;">
+                    <i class="fa-solid fa-circle me-1" style="font-size:.45rem;"></i>Research Environment Active
+                </div>
+            </div>
+        </div>
+        {% if messages %}
+        <div style="padding:1rem 2.5rem 0;">
+            {% for message in messages %}
+            <div class="alert alert-dismissible fade show" role="alert" style="background:rgba(15,29,49,.96);border:1px solid var(--q-border);border-radius:10px;color:#eef6ff;">
+                <i class="fa-solid {% if 'success' in message.tags %}fa-circle-check text-success{% elif 'error' in message.tags %}fa-circle-exclamation text-danger{% else %}fa-circle-info text-info{% endif %} me-2"></i>
+                {{ message }}<button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert"></button>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        <div class="workspace-content">{% block contents %}{% endblock %}</div>
+        <div class="workspace-footer">
+            <span>Quantum-Enhanced Sleep Disorder Prediction &mdash; Hybrid quantum-classical research workspace</span>
+            <span>VQC &bull; QSVM &bull; Sleep Health &amp; Lifestyle Dataset</span>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener('click', function(e) {
+    const sidebar=document.getElementById('workspaceSidebar');
+    if(window.innerWidth<992 && sidebar.classList.contains('open') && !sidebar.contains(e.target) && !e.target.closest('.sidebar-toggle')) sidebar.classList.remove('open');
+});
+</script>
+</body>
+</html>

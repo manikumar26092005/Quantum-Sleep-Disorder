@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block contents %}
+<section class="auth-page">
+    <div class="container">
+        <div class="auth-shell">
+            <div class="auth-intro">
+                <div class="auth-orbit">
+                    <div class="mini-orbit one"></div>
+                    <div class="mini-orbit two"></div>
+                    <div class="mini-core"><i class="fa-solid fa-atom"></i></div>
+                </div>
+                <span class="eyebrow">Research workspace</span>
+                <h1>Quantum Sleep Analytics</h1>
+                <p>Access the hybrid quantum-classical environment for sleep disorder datasets, model workflows, and prediction experiments.</p>
+
+                <div class="auth-status-grid">
+                    <div><i class="fa-solid fa-database"></i><span><strong>~400</strong> records</span></div>
+                    <div><i class="fa-solid fa-layer-group"></i><span><strong>13</strong> attributes</span></div>
+                    <div><i class="fa-solid fa-atom"></i><span><strong>VQC</strong> + QSVM</span></div>
+                </div>
+
+                <div class="auth-mini-card">
+                    <div class="mini-card-top"><span>Prediction classes</span><span class="live-dot">LIVE</span></div>
+                    <div class="class-pills"><span>None</span><span>Insomnia</span><span>Sleep Apnea</span></div>
+                </div>
+            </div>
+
+            <div class="auth-form-panel">
+                <div class="form-heading">
+                    <span class="form-icon"><i class="fa-solid fa-fingerprint"></i></span>
+                    <div>
+                        <span class="section-kicker">Secure access</span>
+                        <h2>Sign in to research lab</h2>
+                        <p>Use your registered workspace credentials.</p>
+                    </div>
+                </div>
+
+                <form action="{% url 'UserLoginCheck' %}" method="POST">
+                    {% csrf_token %}
+                    <div class="field-block">
+                        <label for="loginid">Login ID</label>
+                        <div class="input-shell"><i class="fa-solid fa-user"></i><input type="text" id="loginid" name="loginid" placeholder="Enter your login ID" required></div>
+                    </div>
+
+                    <div class="field-block">
+                        <label for="pswd">Password</label>
+                        <div class="input-shell"><i class="fa-solid fa-lock"></i><input type="password" id="pswd" name="pswd" placeholder="Enter your password" required></div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-4">
+                        <button class="btn btn-accent btn-lg" type="submit"><i class="fa-solid fa-arrow-right-to-bracket me-2"></i>Sign In</button>
+                        <button class="btn btn-soft btn-lg" type="reset"><i class="fa-solid fa-rotate-left me-2"></i>Clear Fields</button>
+                    </div>
+                </form>
+
+                <div class="form-footer">
+                    <span>New researcher?</span>
+                    <a href="{% url 'UserRegister' %}">Create a research profile <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

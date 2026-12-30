@@ -1,0 +1,54 @@
+{
+  "dataset_rows": 400,
+  "labeled_rows": 374,
+  "feature_count": 13,
+  "predictor_count": 12,
+  "target_classes": [
+    "None",
+    "Insomnia",
+    "Sleep Apnea"
+  ],
+  "class_counts_before": {
+    "None": 219,
+    "Insomnia": 77,
+    "Sleep Apnea": 78
+  },
+  "class_counts_after_smote": {
+    "None": 219,
+    "Insomnia": 219,
+    "Sleep Apnea": 219
+  },
+  "quantum_feature_count": 5,
+  "quantum_features": [
+    "BMI Category",
+    "Age",
+    "Sleep Duration",
+    "Physical Activity Level",
+    "Quality of Sleep"
+  ],
+  "quantum_poc_samples": 120,
+  "classical_baseline_accuracy": 0.896969696969697,
+  "classical_macro_f1": 0.8972267963093651,
+  "classical_precision_macro": 0.9014702655255652,
+  "classical_recall_macro": 0.896969696969697,
+  "classical_confusion_matrix": [
+    [
+      44,
+      0,
+      11
+    ],
+    [
+      0,
+      54,
+      1
+    ],
+    [
+      5,
+      0,
+      50
+    ]
+  ],
+  "paper_classical_accuracy": 0.7273,
+  "paper_quantum_accuracy": 0.81,
+  "paper_quantum_advantage": 0.0827
+}

@@ -1,0 +1,278 @@
+{% extends 'base.html' %}
+{% block contents %}
+
+<section class="research-hero">
+    <div class="hero-grid"></div>
+    <div class="container position-relative">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <div class="eyebrow-light"><i class="fa-solid fa-wave-square"></i> Quantum-enhanced sleep analytics</div>
+                <h1 class="hero-title">Sleep disorder prediction, <span>reimagined with quantum learning.</span></h1>
+                <p class="hero-copy">
+                    A hybrid quantum-classical research workflow for classifying <strong>None</strong>,
+                    <strong>Insomnia</strong>, and <strong>Sleep Apnea</strong> from sleep, lifestyle,
+                    demographic, and cardiovascular features.
+                </p>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="{% url 'UserRegister' %}" class="btn btn-accent btn-lg"><i class="fa-solid fa-user-plus me-2"></i>Start Research</a>
+                    <a href="#workflow" class="btn btn-ghost-light btn-lg"><i class="fa-solid fa-diagram-project me-2"></i>Explore Pipeline</a>
+                </div>
+                <div class="hero-note mt-4">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Research prototype based on the supplied 2026 NQComp paper.
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="quantum-panel">
+                    <div class="panel-top">
+                        <div>
+                            <span class="panel-kicker">MODEL STATUS</span>
+                            <h3>Quantum Prediction Core</h3>
+                        </div>
+                        <span class="status-pill"><span></span> Ready</span>
+                    </div>
+
+                    <div class="orbital-visual">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="orbit orbit-three"></div>
+                        <div class="quantum-core"><i class="fa-solid fa-atom"></i></div>
+                        <span class="orbit-node node-a"></span>
+                        <span class="orbit-node node-b"></span>
+                        <span class="orbit-node node-c"></span>
+                    </div>
+
+                    <div class="model-readout">
+                        <div><span>Feature map</span><strong>Optimized Pauli</strong></div>
+                        <div><span>Quantum model</span><strong>QSVM / VQC</strong></div>
+                        <div><span>Output classes</span><strong>3 diagnostic groups</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="metric-strip">
+    <div class="container">
+        <div class="row g-3">
+            <div class="col-6 col-lg-3">
+                <div class="metric-card"><span class="metric-icon"><i class="fa-solid fa-database"></i></span><strong>~400</strong><small>dataset records</small></div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-card"><span class="metric-icon"><i class="fa-solid fa-list-check"></i></span><strong>13</strong><small>input attributes</small></div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-card"><span class="metric-icon"><i class="fa-solid fa-bed"></i></span><strong>3</strong><small>disorder classes</small></div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-card metric-highlight"><span class="metric-icon"><i class="fa-solid fa-arrow-trend-up"></i></span><strong>+8.27%</strong><small>quantum advantage</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="workflow" class="section-space">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-kicker">Research workflow</span>
+            <h2>From patient features to quantum prediction</h2>
+            <p>The paper describes a layered system in which user actions feed preprocessing, model training, quantum execution, model registry, prediction, and storage.</p>
+        </div>
+
+        <div class="workflow-track">
+            <div class="workflow-step">
+                <div class="step-number">01</div>
+                <div class="step-icon"><i class="fa-solid fa-file-medical"></i></div>
+                <h4>Input & dataset</h4>
+                <p>Sleep duration, activity, stress, age, BMI, heart rate, blood pressure and related attributes.</p>
+            </div>
+            <div class="workflow-step">
+                <div class="step-number">02</div>
+                <div class="step-icon"><i class="fa-solid fa-filter"></i></div>
+                <h4>Preprocessing</h4>
+                <p>Cleaning, categorical encoding, Min-Max scaling, outlier handling and derived feature engineering.</p>
+            </div>
+            <div class="workflow-step">
+                <div class="step-number">03</div>
+                <div class="step-icon quantum"><i class="fa-solid fa-atom"></i></div>
+                <h4>Quantum mapping</h4>
+                <p>Classical features are encoded into quantum states using an optimized Pauli feature map.</p>
+            </div>
+            <div class="workflow-step">
+                <div class="step-number">04</div>
+                <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+                <h4>VQC / QSVM</h4>
+                <p>Parameterized quantum processing and quantum kernels create a high-dimensional representation.</p>
+            </div>
+            <div class="workflow-step">
+                <div class="step-number">05</div>
+                <div class="step-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                <h4>Prediction</h4>
+                <p>Classical and quantum outputs are evaluated for the three sleep-disorder categories.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space section-soft">
+    <div class="container">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-7">
+                <div class="research-card h-100">
+                    <div class="card-label"><i class="fa-solid fa-diagram-project"></i> System architecture</div>
+                    <h3>Layered hybrid quantum-classical design</h3>
+                    <p class="muted-copy">The architecture in the paper separates user interaction, preprocessing, model execution, storage, and prediction so the quantum workload can remain isolated from the application interface.</p>
+
+                    <div class="architecture">
+                        <div class="arch-row arch-user"><span><i class="fa-solid fa-user"></i> User</span></div>
+                        <div class="arch-connector"></div>
+                        <div class="arch-row">
+                            <span><i class="fa-solid fa-lock"></i> Authentication</span>
+                            <span><i class="fa-solid fa-cloud-arrow-up"></i> Dataset Management</span>
+                            <span><i class="fa-solid fa-stethoscope"></i> Prediction</span>
+                        </div>
+                        <div class="arch-connector"></div>
+                        <div class="arch-row arch-wide"><span><i class="fa-solid fa-sliders"></i> Data Preprocessing · cleaning · scaling · feature extraction</span></div>
+                        <div class="arch-connector"></div>
+                        <div class="arch-row">
+                            <span class="arch-quantum"><i class="fa-solid fa-atom"></i> Quantum Model Server<br><small>VQC / QSVM</small></span>
+                            <span><i class="fa-solid fa-server"></i> Classical Model Server<br><small>SVM / ML</small></span>
+                        </div>
+                        <div class="arch-connector"></div>
+                        <div class="arch-row">
+                            <span><i class="fa-solid fa-box-archive"></i> Model Registry</span>
+                            <span><i class="fa-solid fa-bolt"></i> Prediction Engine</span>
+                            <span><i class="fa-solid fa-database"></i> Database</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="research-card h-100">
+                    <div class="card-label"><i class="fa-solid fa-wave-square"></i> Quantum circuit</div>
+                    <h3>Feature encoding & optimization</h3>
+                    <p class="muted-copy">The VQC workflow encodes five classical features, applies parameterized quantum operations, optimizes parameters through classical optimization, and decodes the output into predictions.</p>
+
+                    <div class="circuit-card">
+                        <div class="circuit-header"><span>QUBIT</span><span>FEATURE</span><span>VARIATIONAL</span></div>
+                        {% for q in "01234" %}
+                        <div class="circuit-row">
+                            <span>q{{ q }}</span>
+                            <i></i><b>H</b><i></i><b class="gate-accent">P</b><i></i><b>×</b><i></i>
+                        </div>
+                        {% endfor %}
+                        <div class="measure-line"><span>measure</span><i class="fa-solid fa-arrow-right"></i><strong>prediction</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-kicker">Performance</span>
+            <h2>Quantum advantage over the classical baseline</h2>
+            <p>The reported testing results show the optimized QSVC outperforming the classical SVM baseline on the same testing subset.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="score-card">
+                    <div class="score-title">Overall accuracy</div>
+                    <div class="score-compare">
+                        <div><small>Classical SVM</small><strong>0.7273</strong><span class="bar"><i style="width:72.73%"></i></span></div>
+                        <div><small>Optimized QSVC</small><strong class="accent-text">0.8100</strong><span class="bar"><i class="accent-bar" style="width:81%"></i></span></div>
+                    </div>
+                    <div class="advantage"><span>+0.0827</span><small>8.27% improvement</small></div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="research-card">
+                    <div class="card-label"><i class="fa-solid fa-table-list"></i> Class-wise F1-score</div>
+                    <div class="table-responsive">
+                        <table class="table performance-table mb-0">
+                            <thead><tr><th>Class</th><th>Classical</th><th>QSVC</th><th>Change</th></tr></thead>
+                            <tbody>
+                                <tr><td><span class="class-dot insomnia"></span> Insomnia</td><td>0.873</td><td>0.870</td><td class="negative">−0.004</td></tr>
+                                <tr><td><span class="class-dot none"></span> None</td><td>0.627</td><td><strong>0.781</strong></td><td class="positive">+0.154</td></tr>
+                                <tr><td><span class="class-dot apnea"></span> Sleep Apnea</td><td>0.718</td><td><strong>0.776</strong></td><td class="positive">+0.058</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space section-dark">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <span class="section-kicker light">Data preparation</span>
+                <h2>Balance the classes before training</h2>
+                <p class="dark-copy">The original dataset contains 219 “None”, 78 “Sleep Apnea”, and 77 “Insomnia” samples. SMOTE is applied so all three classes reach 219 samples for balanced model training.</p>
+                <div class="feature-list">
+                    <div><span>01</span><strong>Clean</strong><small>Missing-value imputation</small></div>
+                    <div><span>02</span><strong>Encode</strong><small>Label / one-hot encoding</small></div>
+                    <div><span>03</span><strong>Scale</strong><small>Min-Max normalization</small></div>
+                    <div><span>04</span><strong>Balance</strong><small>SMOTE to 219 per class</small></div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="balance-chart">
+                    <div class="chart-title"><span>Class distribution</span><span>Before → After SMOTE</span></div>
+                    <div class="chart-area">
+                        <div class="bar-group"><div class="bars"><span class="bar-before" style="height:100%"></span><span class="bar-after" style="height:100%"></span></div><label>None<small>219 → 219</small></label></div>
+                        <div class="bar-group"><div class="bars"><span class="bar-before" style="height:36%"></span><span class="bar-after" style="height:100%"></span></div><label>Sleep Apnea<small>78 → 219</small></label></div>
+                        <div class="bar-group"><div class="bars"><span class="bar-before" style="height:35%"></span><span class="bar-after" style="height:100%"></span></div><label>Insomnia<small>77 → 219</small></label></div>
+                    </div>
+                    <div class="chart-legend"><span><i class="before-dot"></i> Before</span><span><i class="after-dot"></i> After SMOTE</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-kicker">Research signals</span>
+            <h2>What the paper found</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="insight-card"><span><i class="fa-solid fa-ranking-star"></i></span><h4>Key predictors</h4><p>BMI Category, Age, and Sleep Duration were identified as the three most influential features by Random Forest on the balanced dataset.</p></div>
+            </div>
+            <div class="col-md-4">
+                <div class="insight-card"><span><i class="fa-solid fa-arrow-down-wide-short"></i></span><h4>Fewer ambiguous cases</h4><p>The quantum model improved the “None” class F1-score from 0.627 to 0.781, a 15.4% improvement.</p></div>
+            </div>
+            <div class="col-md-4">
+                <div class="insight-card"><span><i class="fa-solid fa-flask"></i></span><h4>Future direction</h4><p>The paper proposes larger, more diverse datasets, true quantum hardware testing, and eventual integration into a full predictive tool.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="closing-banner">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <span class="eyebrow">Hybrid QML workspace</span>
+                <h2>Ready to explore the research pipeline?</h2>
+                <p>Register or sign in to continue with the existing application workflow.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                <a href="{% url 'UserLogin' %}" class="btn btn-accent btn-lg"><i class="fa-solid fa-right-to-bracket me-2"></i>Open Workspace</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

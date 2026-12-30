@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block contents %}
+<section class="auth-page registration-page">
+    <div class="container">
+        <div class="auth-shell registration-shell">
+            <div class="auth-intro registration-intro">
+                <div class="auth-orbit">
+                    <div class="mini-orbit one"></div>
+                    <div class="mini-orbit two"></div>
+                    <div class="mini-core"><i class="fa-solid fa-user-plus"></i></div>
+                </div>
+                <span class="eyebrow">Researcher onboarding</span>
+                <h1>Create your QML profile</h1>
+                <p>Register for the workspace that supports dataset management, hybrid model training, and sleep disorder prediction experiments.</p>
+
+                <div class="onboarding-steps">
+                    <div class="onboarding-step active"><span>01</span><div><strong>Profile</strong><small>Identity & contact</small></div></div>
+                    <div class="onboarding-step"><span>02</span><div><strong>Dataset</strong><small>Sleep health data</small></div></div>
+                    <div class="onboarding-step"><span>03</span><div><strong>Prediction</strong><small>VQC / QSVM</small></div></div>
+                </div>
+
+                <div class="auth-mini-card">
+                    <div class="mini-card-top"><span>Research focus</span><i class="fa-solid fa-wave-square"></i></div>
+                    <p class="mb-0">Sleep duration · stress · activity · BMI · cardiovascular metrics</p>
+                </div>
+            </div>
+
+            <div class="auth-form-panel registration-form-panel">
+                <div class="form-heading">
+                    <span class="form-icon"><i class="fa-solid fa-user-plus"></i></span>
+                    <div>
+                        <span class="section-kicker">New account</span>
+                        <h2>Researcher registration</h2>
+                        <p>Enter the details used by the existing Django registration workflow.</p>
+                    </div>
+                </div>
+
+                <form action="{% url 'UserRegisterActions' %}" method="POST">
+                    {% csrf_token %}
+
+                    <div class="form-grid">
+                        <div class="field-block">
+                            <label>Full Name</label>
+                            <div class="django-field">{{ form.name }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>Login ID</label>
+                            <div class="django-field">{{ form.loginid }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>Password</label>
+                            <div class="django-field">{{ form.password }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>Mobile Contact</label>
+                            <div class="django-field">{{ form.mobile }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>Email Address</label>
+                            <div class="django-field">{{ form.email }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>Locality / Sector</label>
+                            <div class="django-field">{{ form.locality }}</div>
+                        </div>
+                        <div class="field-block full">
+                            <label>Postal Address</label>
+                            <div class="django-field">{{ form.address }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>City</label>
+                            <div class="django-field">{{ form.city }}</div>
+                        </div>
+                        <div class="field-block">
+                            <label>State</label>
+                            <div class="django-field">{{ form.state }}</div>
+                        </div>
+                    </div>
+
+                    {{ form.status }}
+
+                    <div class="d-grid mt-4">
+                        <button class="btn btn-accent btn-lg" type="submit"><i class="fa-solid fa-user-check me-2"></i>Create Research Profile</button>
+                    </div>
+                </form>
+
+                <div class="form-footer">
+                    <span>Already registered?</span>
+                    <a href="{% url 'UserLogin' %}">Sign in to workspace <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

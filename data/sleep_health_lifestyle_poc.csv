@@ -1,0 +1,401 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure,Heart Rate,Daily Steps,Sleep Disorder
+210,Female,37,Sales Representative,6.71,7,59,4,Normal Weight,155/77,73,7964,None
+281,Male,48,Nurse,5.65,6,50,7,Normal,160/86,80,7327,Insomnia
+34,Male,18,Software Engineer,8.08,8,66,6,Overweight,151/80,62,6578,None
+211,Male,28,Software Engineer,6.29,8,60,1,Normal Weight,148/78,64,10390,None
+94,Male,44,Accountant,6.85,8,52,5,Overweight,151/74,69,8263,None
+85,Male,38,Accountant,8.09,8,52,4,Normal,145/76,61,8193,None
+330,Male,49,Doctor,6.32,5,65,8,Obese,160/88,88,6650,Sleep Apnea
+95,Female,27,Doctor,7.32,9,95,3,Overweight,151/77,71,8318,None
+267,Male,36,Software Engineer,5.36,5,47,7,Normal,159/81,81,7155,Insomnia
+127,Male,37,Scientist,6.44,9,63,4,Overweight,160/81,79,8132,None
+10,Male,27,Sales Representative,7.09,7,60,5,Normal,147/80,72,8785,None
+362,Male,44,Doctor,5.88,5,63,6,Obese,160/84,81,4126,Sleep Apnea
+57,Female,39,Nurse,6.38,9,89,4,Normal,142/79,69,9238,None
+73,Female,46,Manager,6.56,6,42,4,Normal,158/75,69,9957,None
+133,Female,35,Software Engineer,7.5,9,41,2,Normal Weight,138/67,65,10074,None
+43,Female,35,Doctor,8.63,8,82,4,Overweight,146/80,69,8295,None
+279,Female,43,Teacher,5.99,4,25,6,Overweight,160/79,82,4221,Insomnia
+377,Female,33,Manager,8.38,6,47,8,Obese,158/88,69,7020,
+232,Female,37,Nurse,5.32,4,63,7,Normal,154/77,74,6378,Insomnia
+386,Female,40,Accountant,6.24,5,32,5,Normal Weight,158/77,68,10094,
+78,Female,34,Teacher,7.32,9,51,3,Normal,138/73,71,9993,None
+16,Female,25,Sales Representative,6.5,8,83,4,Overweight,150/82,71,10067,None
+392,Male,50,Doctor,6.08,8,64,5,Obese,160/91,96,5365,
+272,Male,43,Sales Representative,5.29,4,55,8,Normal,157/82,78,6985,Insomnia
+1,Male,37,Nurse,6.63,9,76,2,Overweight,152/79,70,8120,None
+397,Male,38,Teacher,6.41,4,35,6,Normal,157/82,75,9078,
+115,Female,41,Doctor,7.06,6,53,5,Normal,153/80,67,7083,None
+226,Male,51,Teacher,5.89,5,49,6,Overweight,160/84,86,7784,Insomnia
+263,Female,31,Software Engineer,5.19,7,55,7,Obese,160/78,82,8555,Insomnia
+105,Female,33,Software Engineer,8.04,9,61,5,Normal,156/78,81,7026,None
+396,Male,47,Doctor,5.69,5,65,5,Overweight,160/86,86,5502,
+194,Male,31,Sales Representative,7.63,9,80,6,Normal Weight,151/76,70,8513,None
+262,Female,26,Software Engineer,5.58,5,65,7,Overweight,160/83,82,8115,Insomnia
+58,Female,31,Scientist,8.22,8,85,3,Normal,156/77,71,7457,None
+233,Male,49,Scientist,5.39,5,37,7,Overweight,159/79,76,6584,Insomnia
+117,Female,37,Accountant,6.33,8,73,2,Normal,154/80,75,8824,None
+114,Male,17,Teacher,7.34,9,46,3,Normal,133/78,64,8564,None
+343,Male,66,Doctor,5.74,4,20,6,Overweight,158/79,77,5909,Sleep Apnea
+159,Male,38,Scientist,7.2,8,76,2,Normal,152/80,71,8491,None
+142,Female,29,Teacher,7.49,10,43,4,Normal,159/80,73,8555,None
+382,Male,40,Accountant,5.24,5,41,7,Overweight,158/80,70,10909,
+56,Female,26,Accountant,5.87,9,95,4,Normal Weight,144/80,68,8156,None
+77,Male,31,Doctor,6.88,8,68,3,Overweight,149/77,70,6229,None
+26,Male,37,Sales Representative,7.23,8,63,4,Normal Weight,158/81,78,5420,None
+83,Male,25,Manager,7.15,9,75,4,Normal,154/70,72,9940,None
+383,Female,34,Scientist,4.51,8,63,5,Normal,155/88,81,3890,
+149,Female,30,Software Engineer,6.51,8,59,7,Normal,145/82,71,7146,None
+182,Male,23,Sales Representative,6.11,8,65,2,Normal,150/78,70,5912,None
+23,Male,37,Manager,8.15,7,62,5,Normal,149/79,67,8339,None
+174,Male,38,Software Engineer,7.29,8,65,4,Normal Weight,146/74,68,8738,None
+47,Female,46,Sales Representative,6.96,9,66,4,Normal Weight,141/80,67,7370,None
+322,Male,51,Teacher,6.31,4,32,9,Overweight,160/89,86,4638,Sleep Apnea
+339,Male,38,Teacher,6.23,7,54,7,Overweight,160/79,74,4913,Sleep Apnea
+71,Female,43,Scientist,7.22,7,51,4,Normal Weight,155/81,77,9819,None
+375,Male,36,Accountant,7.47,6,48,4,Normal,136/79,52,8595,
+40,Male,32,Manager,6.39,9,61,5,Normal,160/79,69,8918,None
+224,Male,42,Doctor,4.96,5,39,5,Overweight,160/85,75,3271,Insomnia
+173,Female,34,Nurse,6.96,9,62,4,Normal,160/86,80,6891,None
+31,Female,35,Scientist,7.43,9,40,3,Normal,140/78,60,10271,None
+153,Female,35,Doctor,6.99,9,71,2,Normal Weight,149/73,65,7807,None
+125,Male,42,Nurse,7.22,8,62,4,Normal,155/81,71,7406,None
+295,Female,17,Teacher,5.91,4,51,6,Obese,151/77,76,6394,Insomnia
+256,Female,55,Sales Representative,6.59,7,31,8,Overweight,160/87,79,4345,Insomnia
+79,Male,28,Nurse,6.89,8,65,4,Overweight,150/78,65,7465,None
+102,Female,35,Doctor,7.2,9,35,2,Normal,141/73,67,8194,None
+32,Female,43,Accountant,7.33,8,68,3,Normal,144/77,69,8960,None
+353,Male,39,Manager,5.65,6,47,7,Normal,160/90,78,6422,Sleep Apnea
+269,Female,35,Software Engineer,5.8,5,50,9,Normal,160/84,84,6270,Insomnia
+395,Male,26,Teacher,6.22,3,59,4,Overweight,158/87,84,4384,
+74,Male,31,Nurse,6.79,7,61,6,Normal Weight,160/79,67,10786,None
+321,Male,47,Teacher,6.01,6,44,7,Overweight,157/83,70,5613,Sleep Apnea
+141,Male,45,Manager,6.42,8,81,5,Normal Weight,151/79,68,8039,None
+6,Male,28,Manager,7.73,7,60,4,Normal Weight,152/82,74,9452,None
+46,Female,34,Scientist,7.63,8,73,3,Overweight,160/79,79,7335,None
+389,Female,25,Teacher,6.65,4,64,6,Normal,156/81,82,6154,
+247,Female,34,Teacher,5.59,4,45,6,Normal,160/86,83,6978,Insomnia
+228,Male,30,Accountant,6.42,5,20,8,Normal,160/84,87,5885,Insomnia
+370,Female,43,Sales Representative,6.89,6,85,5,Overweight,160/86,84,6156,Sleep Apnea
+177,Female,34,Sales Representative,8.07,8,64,3,Normal,151/74,72,8517,None
+290,Male,42,Sales Representative,6.04,6,31,7,Obese,160/87,82,5773,Insomnia
+4,Female,44,Teacher,7.14,7,55,5,Normal,156/81,73,7701,None
+19,Male,25,Manager,6.72,8,75,2,Normal,153/76,67,8106,None
+203,Male,45,Accountant,7.23,8,69,4,Normal,160/82,83,8175,None
+251,Female,39,Manager,5.63,4,25,8,Overweight,160/90,99,4588,Insomnia
+275,Female,32,Teacher,5.54,4,61,8,Overweight,160/88,91,5753,Insomnia
+64,Male,32,Accountant,6.64,8,78,1,Normal Weight,146/71,64,10253,None
+249,Male,42,Accountant,5.75,6,47,8,Overweight,159/81,76,7424,Insomnia
+302,Male,47,Nurse,5.79,7,45,6,Overweight,160/88,78,5547,Sleep Apnea
+109,Male,28,Accountant,7.21,8,72,6,Overweight,150/77,63,10520,None
+91,Female,34,Teacher,7.78,9,67,3,Normal,151/79,66,8498,None
+234,Male,34,Accountant,5.86,5,41,7,Normal,160/84,82,7866,Insomnia
+336,Female,64,Accountant,5.9,5,68,7,Obese,157/84,81,5153,Sleep Apnea
+119,Female,34,Nurse,7.06,8,49,4,Overweight,151/78,72,8048,None
+221,Female,50,Teacher,6.08,3,42,9,Normal,160/86,81,5722,Insomnia
+181,Male,26,Software Engineer,6.4,9,68,4,Normal Weight,149/77,68,9657,None
+315,Male,46,Software Engineer,6.74,7,55,6,Obese,160/90,79,4800,Sleep Apnea
+374,Male,41,Scientist,5.74,5,54,8,Overweight,160/84,73,4084,Sleep Apnea
+381,Female,51,Nurse,6.62,6,44,6,Normal,142/73,54,7814,
+240,Female,33,Scientist,5.79,5,32,7,Obese,160/80,87,4891,Insomnia
+76,Male,37,Accountant,7.43,6,72,3,Normal,153/73,69,8600,None
+248,Female,28,Doctor,5.8,5,68,9,Overweight,160/86,95,4810,Insomnia
+111,Female,48,Sales Representative,6.93,9,66,5,Normal Weight,155/81,69,8361,None
+17,Male,38,Teacher,8.04,8,50,2,Normal,150/77,80,8284,None
+67,Male,26,Manager,8.33,9,78,3,Normal,156/80,73,9031,None
+154,Male,30,Teacher,6.84,8,78,5,Normal Weight,156/80,83,7263,None
+8,Female,29,Scientist,7.0,8,50,5,Normal,156/79,70,9076,None
+20,Female,29,Scientist,7.08,8,67,3,Normal,146/77,71,11520,None
+138,Male,40,Teacher,6.33,8,62,4,Normal,150/70,61,6985,None
+356,Female,51,Manager,5.95,6,63,6,Overweight,160/83,83,6181,Sleep Apnea
+350,Male,38,Scientist,5.83,5,57,6,Overweight,160/86,80,4690,Sleep Apnea
+132,Female,25,Nurse,6.89,8,80,4,Normal Weight,160/79,72,5971,None
+388,Female,43,Scientist,8.06,8,68,3,Obese,139/76,65,8455,
+293,Male,23,Teacher,5.63,6,66,8,Normal,157/84,76,6333,Insomnia
+387,Male,42,Accountant,6.64,4,80,5,Overweight,158/80,68,6670,
+298,Female,39,Accountant,5.86,4,43,7,Obese,155/85,77,7072,Sleep Apnea
+61,Male,30,Doctor,6.96,8,74,6,Normal Weight,141/77,67,8876,None
+80,Male,33,Teacher,8.07,8,89,4,Normal,153/80,70,7208,None
+286,Male,34,Doctor,5.85,4,49,9,Obese,160/83,80,2500,Insomnia
+306,Female,47,Accountant,5.87,4,37,6,Overweight,160/85,92,5541,Sleep Apnea
+282,Female,28,Scientist,6.31,5,27,8,Overweight,160/80,85,7855,Insomnia
+158,Male,32,Accountant,7.02,8,58,3,Normal Weight,152/72,72,8134,None
+110,Male,20,Accountant,7.11,7,76,6,Normal Weight,159/81,71,7629,None
+18,Male,40,Manager,6.98,8,63,4,Normal,151/76,70,9272,None
+348,Male,42,Nurse,5.43,4,52,7,Obese,160/85,77,6014,Sleep Apnea
+25,Female,47,Nurse,7.41,7,51,5,Normal,149/79,72,6406,None
+176,Male,38,Sales Representative,7.34,7,78,4,Normal Weight,160/82,77,9250,None
+352,Female,48,Software Engineer,5.94,7,62,6,Overweight,156/81,83,6106,Sleep Apnea
+333,Female,33,Sales Representative,5.42,6,49,6,Obese,158/83,80,6021,Sleep Apnea
+168,Male,28,Nurse,7.48,8,30,5,Normal Weight,143/75,66,9730,None
+246,Male,46,Teacher,6.24,4,33,7,Overweight,149/78,64,6361,Insomnia
+312,Female,50,Nurse,6.32,5,59,7,Overweight,160/80,80,7533,Sleep Apnea
+146,Female,36,Nurse,8.51,7,63,6,Overweight,152/77,65,8768,None
+259,Male,48,Accountant,5.22,6,41,4,Overweight,160/75,70,6690,Insomnia
+178,Male,23,Teacher,7.51,6,67,3,Overweight,148/79,67,9291,None
+120,Female,42,Manager,6.25,9,60,4,Overweight,149/83,77,9994,None
+195,Female,35,Nurse,6.78,8,55,3,Normal,152/74,70,9195,None
+230,Female,31,Manager,6.63,4,36,9,Normal,160/82,74,5798,Insomnia
+266,Female,37,Doctor,6.09,4,49,8,Obese,160/88,78,5875,Insomnia
+219,Male,43,Nurse,8.42,8,38,3,Normal Weight,158/81,73,8798,None
+308,Male,35,Nurse,5.66,7,54,6,Overweight,159/83,81,5617,Sleep Apnea
+37,Male,16,Scientist,6.83,9,61,4,Normal Weight,160/81,77,8417,None
+140,Female,23,Doctor,7.1,7,69,5,Normal,153/83,71,10393,None
+292,Male,31,Manager,5.67,5,44,5,Overweight,160/78,78,5634,Insomnia
+156,Male,24,Nurse,8.14,9,68,2,Normal Weight,144/68,63,10254,None
+197,Female,42,Doctor,7.47,8,46,3,Normal,142/82,76,7256,None
+285,Male,25,Software Engineer,6.24,5,59,7,Normal,160/82,84,5518,Insomnia
+60,Male,29,Scientist,6.48,9,69,7,Normal Weight,160/86,72,8299,None
+112,Female,47,Sales Representative,8.0,8,69,3,Normal,146/80,66,10444,None
+166,Male,36,Accountant,6.34,8,77,3,Normal Weight,133/76,57,8180,None
+364,Male,43,Scientist,6.8,6,39,6,Overweight,160/80,84,7473,Sleep Apnea
+7,Female,33,Sales Representative,6.5,7,53,5,Normal,154/82,74,7987,None
+334,Female,46,Manager,6.22,6,46,6,Overweight,160/90,90,4575,Sleep Apnea
+276,Male,34,Teacher,5.99,6,43,9,Normal,160/84,79,4818,Insomnia
+151,Male,30,Software Engineer,6.91,8,48,5,Normal,145/77,66,10807,None
+11,Male,30,Doctor,7.33,8,84,4,Normal,154/83,71,8763,None
+193,Female,35,Software Engineer,7.08,7,58,4,Normal,156/81,73,9797,None
+104,Female,37,Nurse,7.43,7,75,3,Normal,151/79,69,6848,None
+82,Female,50,Sales Representative,7.11,8,62,4,Normal,154/81,72,9898,None
+317,Male,43,Sales Representative,4.98,6,65,6,Overweight,160/83,80,6059,Sleep Apnea
+399,Female,46,Nurse,7.76,7,21,4,Overweight,156/77,75,1611,
+376,Female,32,Teacher,6.02,6,62,5,Normal,153/78,67,9562,
+209,Female,41,Accountant,6.36,8,73,3,Normal Weight,156/74,74,9847,None
+287,Male,47,Manager,5.64,5,40,5,Normal,160/85,84,3257,Insomnia
+169,Male,43,Accountant,6.14,9,64,3,Overweight,143/73,63,9539,None
+354,Female,46,Nurse,5.62,5,51,6,Overweight,154/79,71,4252,Sleep Apnea
+90,Female,32,Doctor,7.01,8,69,4,Normal,143/79,73,5970,None
+378,Male,43,Software Engineer,4.5,7,55,6,Obese,155/79,74,6894,
+164,Female,37,Accountant,7.29,8,73,4,Normal,149/77,75,7825,None
+148,Male,30,Software Engineer,7.88,7,72,3,Normal,141/73,69,9547,None
+229,Male,29,Teacher,5.7,6,27,5,Overweight,155/83,73,5490,Insomnia
+93,Female,33,Teacher,7.26,10,48,6,Normal Weight,160/80,72,8642,None
+70,Male,33,Doctor,6.6,8,56,2,Normal,155/80,72,6355,None
+124,Male,40,Doctor,7.2,8,59,7,Overweight,160/86,77,10141,None
+97,Female,38,Scientist,7.74,9,78,5,Normal,151/84,73,7183,None
+144,Male,42,Nurse,7.2,8,47,5,Normal Weight,151/78,67,9278,None
+327,Male,49,Manager,6.14,5,59,10,Obese,160/86,82,4975,Sleep Apnea
+98,Male,41,Nurse,8.02,8,51,4,Normal,153/76,70,9860,None
+239,Male,49,Accountant,4.93,5,37,7,Obese,154/88,76,8393,Insomnia
+69,Female,36,Accountant,6.6,8,65,2,Normal,149/77,69,10657,None
+24,Male,30,Software Engineer,7.46,9,66,4,Normal Weight,151/85,70,7634,None
+38,Male,28,Manager,6.87,7,54,4,Normal Weight,153/83,80,6841,None
+145,Male,44,Teacher,7.1,7,58,6,Normal Weight,144/82,67,8216,None
+123,Male,49,Doctor,7.53,8,71,2,Normal,150/77,68,8255,None
+183,Female,25,Scientist,7.29,9,74,4,Normal Weight,149/80,66,9061,None
+68,Female,37,Accountant,6.22,8,58,2,Normal Weight,160/79,80,10131,None
+199,Male,39,Accountant,7.08,7,59,4,Normal,147/85,73,9590,None
+325,Male,45,Teacher,5.9,6,48,6,Obese,160/87,86,5394,Sleep Apnea
+220,Male,51,Software Engineer,5.98,6,41,6,Normal,158/83,79,7046,Insomnia
+318,Female,63,Scientist,6.03,5,65,7,Obese,160/82,90,4686,Sleep Apnea
+196,Female,24,Scientist,8.07,7,52,4,Normal Weight,143/73,64,8134,None
+126,Male,32,Doctor,6.69,7,45,4,Normal Weight,155/76,67,4953,None
+147,Female,34,Sales Representative,6.32,8,70,4,Normal,147/77,75,8937,None
+372,Female,38,Nurse,5.59,6,49,7,Obese,159/84,77,7651,Sleep Apnea
+87,Male,36,Teacher,7.6,8,72,2,Overweight,156/80,68,7920,None
+337,Male,49,Nurse,7.02,6,19,6,Overweight,160/84,88,4464,Sleep Apnea
+341,Female,44,Accountant,5.6,4,31,4,Overweight,160/84,86,3362,Sleep Apnea
+338,Female,47,Doctor,4.97,4,50,6,Overweight,160/76,73,6599,Sleep Apnea
+355,Male,45,Accountant,6.03,6,48,7,Obese,160/87,86,6126,Sleep Apnea
+335,Female,44,Nurse,6.53,7,49,6,Overweight,156/80,80,6795,Sleep Apnea
+303,Male,52,Doctor,6.8,5,53,5,Normal,158/85,87,5742,Sleep Apnea
+184,Female,35,Nurse,7.63,9,55,2,Overweight,153/76,71,6442,None
+204,Male,15,Teacher,7.48,6,82,4,Normal Weight,147/76,64,6636,None
+284,Male,47,Sales Representative,6.17,6,30,8,Normal,160/82,79,6335,Insomnia
+212,Male,29,Scientist,6.85,8,37,2,Normal Weight,160/85,79,7977,None
+283,Male,40,Software Engineer,5.5,4,44,8,Normal,158/85,74,7962,Insomnia
+130,Female,51,Scientist,6.4,8,85,5,Normal Weight,149/82,70,8895,None
+39,Female,33,Nurse,6.19,9,57,3,Overweight,149/81,66,9013,None
+12,Male,25,Teacher,6.85,7,60,2,Normal Weight,148/79,68,6735,None
+326,Female,50,Doctor,6.25,6,50,7,Obese,160/88,88,5458,Sleep Apnea
+186,Male,35,Accountant,7.32,9,71,4,Normal,160/77,70,8466,None
+223,Male,23,Software Engineer,6.11,6,51,7,Overweight,160/79,83,5940,Insomnia
+113,Female,17,Software Engineer,6.09,9,65,4,Normal,148/77,69,10904,None
+180,Female,35,Nurse,6.58,9,50,5,Normal,145/78,72,9199,None
+328,Male,34,Scientist,5.58,4,58,10,Overweight,160/83,70,6859,Sleep Apnea
+300,Male,56,Accountant,6.0,5,63,5,Overweight,160/85,84,6133,Sleep Apnea
+118,Male,56,Sales Representative,7.08,7,70,5,Normal Weight,144/80,63,11271,None
+369,Female,54,Accountant,6.62,5,50,7,Obese,160/89,81,5431,Sleep Apnea
+278,Female,32,Teacher,5.34,4,58,8,Obese,160/85,78,7009,Insomnia
+385,Male,36,Teacher,6.42,7,25,9,Normal,160/88,86,4849,
+288,Female,32,Manager,6.45,4,58,6,Normal,159/80,75,4662,Insomnia
+363,Male,38,Manager,6.17,5,85,7,Obese,160/81,91,3022,Sleep Apnea
+165,Male,20,Teacher,7.6,9,82,2,Normal,155/76,78,7951,None
+254,Male,37,Manager,5.47,4,29,8,Normal,151/86,71,7051,Insomnia
+137,Male,29,Sales Representative,7.62,9,63,4,Normal,142/78,65,7123,None
+155,Male,29,Nurse,6.62,7,63,3,Normal,143/76,64,11871,None
+200,Female,30,Sales Representative,6.11,9,65,5,Normal,160/83,72,8935,None
+198,Male,25,Accountant,7.38,8,78,5,Overweight,152/81,65,8665,None
+393,Male,48,Sales Representative,6.02,7,59,4,Overweight,159/81,78,7431,
+3,Female,33,Accountant,6.96,8,71,4,Normal,149/81,72,11069,None
+205,Male,35,Teacher,8.72,9,77,5,Normal Weight,147/78,68,6034,None
+116,Female,49,Nurse,7.09,8,47,5,Normal,151/81,66,8473,None
+235,Female,41,Doctor,6.58,6,21,7,Normal,160/78,76,7294,Insomnia
+238,Male,37,Sales Representative,6.15,5,30,7,Overweight,156/84,78,6210,Insomnia
+27,Female,32,Doctor,6.23,8,85,2,Normal,153/78,68,8426,None
+121,Female,38,Nurse,6.32,8,69,5,Normal Weight,152/79,71,10268,None
+358,Female,53,Nurse,6.04,5,63,6,Obese,160/80,69,4982,Sleep Apnea
+225,Male,41,Software Engineer,5.82,6,66,8,Overweight,160/86,79,6571,Insomnia
+361,Female,42,Accountant,6.62,6,40,6,Obese,160/88,87,4200,Sleep Apnea
+379,Female,70,Doctor,5.98,7,28,6,Normal,158/75,71,9090,
+351,Female,49,Scientist,7.2,7,46,6,Obese,160/87,76,7232,Sleep Apnea
+380,Female,58,Teacher,5.51,9,73,7,Normal Weight,159/77,76,6058,
+128,Female,31,Software Engineer,8.01,8,92,4,Normal,148/80,72,9655,None
+75,Male,36,Teacher,7.4,10,75,3,Normal Weight,149/77,67,7912,None
+323,Male,48,Nurse,5.75,4,53,5,Obese,160/83,100,7490,Sleep Apnea
+30,Female,29,Nurse,6.64,8,50,3,Normal Weight,135/78,66,9886,None
+84,Female,38,Manager,5.8,7,70,5,Normal,160/78,65,10144,None
+390,Female,43,Software Engineer,4.54,6,36,6,Normal,160/80,78,7038,
+108,Male,27,Nurse,7.49,9,58,5,Overweight,150/79,66,7152,None
+250,Female,32,Sales Representative,5.49,6,57,7,Normal,160/85,87,6316,Insomnia
+297,Male,46,Manager,6.23,5,43,5,Overweight,159/82,74,3182,Sleep Apnea
+134,Male,33,Nurse,7.1,8,77,5,Normal,145/79,57,9240,None
+245,Female,33,Doctor,6.54,5,34,6,Overweight,160/83,82,6728,Insomnia
+185,Male,30,Sales Representative,7.97,7,55,4,Normal,151/79,72,9593,None
+291,Female,36,Accountant,5.47,6,55,5,Overweight,160/82,79,7012,Insomnia
+45,Female,42,Doctor,6.8,7,30,3,Overweight,150/78,72,7828,None
+368,Male,49,Software Engineer,5.1,3,54,6,Overweight,160/84,85,8568,Sleep Apnea
+66,Female,44,Software Engineer,6.64,7,66,5,Normal Weight,155/79,73,8053,None
+86,Male,34,Accountant,7.32,8,53,3,Normal Weight,150/72,67,6799,None
+243,Male,21,Manager,6.68,6,55,8,Overweight,160/82,76,5787,Insomnia
+187,Female,38,Manager,7.79,8,93,4,Overweight,149/81,65,8078,None
+160,Male,38,Manager,7.06,6,74,5,Normal Weight,156/75,64,9308,None
+13,Male,50,Teacher,8.8,8,53,1,Normal,148/75,65,8001,None
+36,Female,33,Sales Representative,7.31,9,60,5,Normal,146/75,69,9495,None
+29,Female,41,Doctor,7.1,9,74,6,Normal,155/80,60,8419,None
+171,Male,31,Software Engineer,6.21,7,54,3,Normal Weight,151/75,70,8794,None
+143,Male,44,Software Engineer,5.91,9,69,5,Normal,155/73,65,8675,None
+319,Female,44,Accountant,6.74,6,32,5,Obese,160/81,81,4693,Sleep Apnea
+273,Female,40,Accountant,6.41,7,55,7,Normal,160/83,73,5800,Insomnia
+222,Male,34,Software Engineer,6.34,4,59,8,Overweight,160/82,79,5772,Insomnia
+96,Female,23,Teacher,6.35,9,61,3,Normal Weight,159/83,74,8716,None
+52,Female,32,Sales Representative,6.61,9,88,3,Normal Weight,152/83,71,10433,None
+241,Male,47,Accountant,6.38,6,38,7,Obese,157/85,70,6508,Insomnia
+299,Female,60,Teacher,6.27,5,21,4,Overweight,160/81,79,4051,Sleep Apnea
+305,Female,29,Software Engineer,5.88,7,50,6,Overweight,160/86,88,7434,Sleep Apnea
+179,Male,31,Software Engineer,7.75,7,68,5,Normal,160/84,81,7583,None
+42,Female,50,Teacher,7.81,7,69,4,Normal Weight,157/75,71,9243,None
+311,Male,41,Teacher,6.88,7,40,7,Obese,157/81,73,7047,Sleep Apnea
+207,Male,44,Sales Representative,8.06,9,53,4,Normal Weight,158/85,85,10276,None
+255,Female,33,Manager,5.6,5,59,7,Obese,153/85,81,5369,Insomnia
+332,Female,37,Doctor,5.82,6,73,6,Overweight,160/85,92,5075,Sleep Apnea
+5,Male,41,Manager,7.32,9,65,4,Normal Weight,143/81,61,8116,None
+257,Female,45,Accountant,5.94,4,40,6,Obese,157/89,86,7373,Insomnia
+359,Male,40,Software Engineer,5.35,6,27,7,Obese,160/91,85,5292,Sleep Apnea
+101,Female,30,Nurse,7.21,9,70,4,Normal,153/82,76,8720,None
+227,Female,41,Doctor,6.03,6,46,8,Overweight,160/80,82,4916,Insomnia
+342,Female,52,Sales Representative,6.36,4,46,5,Overweight,145/84,70,4133,Sleep Apnea
+214,Male,37,Software Engineer,7.75,8,65,5,Normal Weight,154/79,74,9483,None
+172,Female,42,Nurse,6.54,8,57,4,Normal Weight,152/79,68,8216,None
+99,Male,38,Software Engineer,7.2,7,62,4,Normal Weight,154/80,80,8381,None
+216,Male,24,Accountant,6.48,8,50,3,Normal,148/76,67,10087,None
+62,Male,28,Software Engineer,5.92,7,54,4,Normal,155/75,68,7263,None
+48,Female,30,Software Engineer,7.83,6,55,2,Overweight,148/78,71,8284,None
+33,Female,46,Accountant,6.79,7,67,5,Normal,160/81,77,9528,None
+268,Female,37,Doctor,5.57,4,39,7,Normal,160/83,75,7531,Insomnia
+201,Female,22,Software Engineer,7.45,9,79,3,Normal Weight,152/77,75,11587,None
+357,Male,29,Scientist,5.88,5,47,8,Normal,159/87,76,2000,Sleep Apnea
+28,Male,48,Teacher,7.85,8,85,5,Overweight,156/75,68,8579,None
+313,Male,50,Sales Representative,6.47,6,60,7,Overweight,160/86,81,4748,Sleep Apnea
+231,Male,37,Sales Representative,5.85,4,44,7,Obese,160/87,86,5572,Insomnia
+261,Female,37,Accountant,5.51,5,49,6,Overweight,156/82,73,8989,Insomnia
+289,Male,42,Teacher,5.51,6,50,7,Overweight,160/93,79,6715,Insomnia
+163,Male,32,Scientist,7.57,8,56,4,Overweight,160/82,72,6823,None
+371,Male,56,Manager,6.39,5,68,8,Overweight,160/83,83,5916,Sleep Apnea
+139,Male,37,Doctor,7.85,8,71,3,Normal,140/71,60,5686,None
+63,Male,27,Teacher,7.51,8,72,4,Normal,138/79,63,8485,None
+136,Male,33,Accountant,6.22,7,71,4,Normal,141/75,65,7801,None
+129,Female,42,Software Engineer,7.22,7,48,2,Normal Weight,147/76,70,9850,None
+9,Male,31,Nurse,7.16,7,47,2,Overweight,148/80,72,7413,None
+65,Male,26,Doctor,7.45,8,71,4,Overweight,140/82,70,9433,None
+301,Female,34,Manager,6.77,5,51,5,Overweight,160/81,77,5740,Sleep Apnea
+15,Male,29,Sales Representative,8.37,7,75,3,Overweight,153/77,72,8312,None
+157,Male,27,Scientist,7.58,9,78,2,Normal,151/73,76,6509,None
+41,Female,36,Manager,7.79,7,68,4,Normal,145/76,64,6592,None
+367,Male,46,Doctor,6.21,6,45,6,Normal,160/83,89,6750,Sleep Apnea
+324,Female,57,Nurse,5.57,5,47,5,Normal,157/84,81,4351,Sleep Apnea
+217,Male,31,Software Engineer,7.38,8,54,4,Normal Weight,148/80,71,9414,None
+280,Female,25,Software Engineer,5.39,5,29,7,Obese,153/79,68,5731,Insomnia
+347,Male,40,Accountant,6.54,5,39,8,Obese,160/83,85,4962,Sleep Apnea
+237,Female,41,Nurse,5.37,6,30,8,Obese,160/84,79,5770,Insomnia
+208,Female,26,Manager,7.07,8,84,4,Normal Weight,153/79,73,7661,None
+213,Female,30,Manager,7.19,9,46,5,Overweight,145/77,70,8208,None
+296,Female,32,Teacher,5.8,4,53,7,Obese,160/81,76,6293,Insomnia
+365,Male,36,Accountant,6.29,4,47,7,Obese,160/83,74,5468,Sleep Apnea
+252,Female,43,Doctor,4.88,4,31,5,Normal,143/79,62,4281,Insomnia
+391,Male,37,Doctor,5.36,7,65,10,Obese,160/84,72,5848,
+366,Male,41,Nurse,5.41,5,55,7,Normal,153/90,76,7286,Sleep Apnea
+304,Female,63,Teacher,6.75,4,68,8,Overweight,158/86,79,7133,Sleep Apnea
+270,Female,37,Scientist,4.94,4,58,7,Normal,160/80,79,5320,Insomnia
+202,Male,27,Software Engineer,5.8,8,69,3,Normal Weight,154/79,70,10049,None
+162,Male,35,Scientist,7.68,7,49,2,Normal Weight,140/76,63,8038,None
+44,Female,43,Teacher,7.4,8,70,4,Normal,136/80,59,8097,None
+218,Male,34,Sales Representative,7.14,8,66,5,Normal,156/77,69,9478,None
+191,Male,37,Nurse,7.23,8,71,5,Normal Weight,153/83,82,8781,None
+310,Female,50,Scientist,5.27,6,45,7,Obese,160/84,83,6092,Sleep Apnea
+260,Male,37,Teacher,5.95,4,45,5,Obese,160/80,73,8640,Insomnia
+106,Male,31,Doctor,7.43,8,57,3,Normal,150/75,64,11237,None
+54,Female,39,Software Engineer,7.62,8,44,5,Normal,150/76,71,6791,None
+2,Female,35,Accountant,7.82,8,54,4,Normal,151/84,75,8440,None
+50,Female,27,Manager,7.16,8,65,3,Normal,155/79,74,8308,None
+81,Female,30,Software Engineer,7.74,9,82,5,Normal,141/76,58,8118,None
+206,Male,29,Manager,8.03,9,72,5,Normal Weight,154/81,71,7077,None
+35,Male,37,Scientist,6.42,6,65,3,Overweight,155/77,74,8665,None
+264,Male,47,Sales Representative,5.66,6,75,7,Overweight,159/86,78,7283,Insomnia
+92,Female,27,Accountant,7.74,9,66,3,Normal,149/73,66,9151,None
+340,Male,49,Software Engineer,5.28,6,43,8,Overweight,160/86,90,4542,Sleep Apnea
+53,Female,21,Scientist,6.5,8,58,5,Normal Weight,142/75,59,9118,None
+346,Male,46,Accountant,6.72,4,49,6,Normal,160/81,98,5507,Sleep Apnea
+265,Female,41,Doctor,4.78,4,64,7,Normal,156/84,76,6017,Insomnia
+242,Male,27,Manager,6.12,5,54,8,Obese,152/79,66,5306,Insomnia
+14,Female,33,Software Engineer,6.63,7,59,4,Normal Weight,145/76,70,9679,None
+316,Male,35,Doctor,6.8,6,60,5,Overweight,160/82,87,5545,Sleep Apnea
+89,Female,37,Nurse,7.57,8,74,4,Normal,152/81,78,7899,None
+274,Female,44,Scientist,6.07,5,52,7,Obese,154/82,72,6480,Insomnia
+167,Male,31,Nurse,6.61,8,77,5,Normal,153/82,73,7106,None
+329,Female,41,Manager,5.9,6,47,6,Obese,159/85,80,3819,Sleep Apnea
+394,Male,40,Doctor,6.06,9,36,6,Normal Weight,160/86,90,5193,
+135,Male,25,Doctor,8.3,7,73,2,Overweight,154/83,79,8186,None
+307,Male,51,Accountant,5.87,7,58,5,Overweight,160/87,93,5346,Sleep Apnea
+384,Female,48,Doctor,4.5,4,52,5,Overweight,160/87,92,7625,
+320,Male,57,Manager,6.03,7,53,7,Overweight,160/83,86,6087,Sleep Apnea
+244,Male,42,Teacher,5.29,7,36,8,Normal,160/83,80,6122,Insomnia
+55,Male,40,Nurse,7.33,8,82,3,Normal,148/82,71,7756,None
+51,Female,23,Scientist,7.16,8,54,4,Overweight,145/77,78,9997,None
+175,Female,38,Sales Representative,7.5,8,76,4,Normal,150/77,71,8390,None
+190,Male,40,Doctor,7.53,9,95,2,Overweight,144/72,66,7479,None
+398,Male,32,Doctor,8.13,8,60,9,Overweight,160/81,74,7732,
+188,Male,34,Doctor,7.02,10,69,3,Normal,146/76,64,9623,None
+170,Male,45,Doctor,6.46,9,64,3,Normal,140/70,65,6970,None
+59,Female,21,Sales Representative,7.19,7,60,4,Normal,148/77,60,9078,None
+49,Female,26,Teacher,7.59,9,69,5,Normal Weight,156/79,82,8395,None
+345,Male,50,Software Engineer,6.11,7,56,7,Overweight,160/88,82,5173,Sleep Apnea
+236,Female,35,Doctor,6.44,3,28,6,Obese,160/82,75,7818,Insomnia
+253,Female,40,Nurse,6.25,6,59,7,Normal,160/85,81,6184,Insomnia
+22,Male,27,Nurse,7.15,7,47,7,Normal,145/78,63,10704,None
+314,Male,36,Sales Representative,6.35,8,51,6,Obese,160/85,96,4166,Sleep Apnea
+161,Male,33,Scientist,7.61,8,51,4,Normal Weight,147/77,70,8763,None
+277,Male,31,Scientist,7.0,5,26,6,Normal,160/81,81,6721,Insomnia
+192,Male,34,Sales Representative,6.94,10,71,5,Normal,139/77,64,8544,None
+294,Male,41,Manager,6.21,4,40,4,Normal,160/82,86,5318,Insomnia
+344,Female,52,Sales Representative,6.01,6,60,5,Overweight,159/84,76,4121,Sleep Apnea
+258,Female,34,Doctor,5.42,7,61,7,Normal,160/85,77,6295,Insomnia
+309,Female,44,Manager,5.13,5,70,7,Overweight,160/83,71,5442,Sleep Apnea
+150,Male,50,Scientist,6.95,8,77,4,Overweight,136/75,56,9269,None
+131,Male,24,Doctor,7.38,8,57,4,Normal Weight,141/79,63,8075,None
+152,Male,35,Doctor,7.22,8,64,4,Normal Weight,147/75,66,9597,None
+360,Male,44,Sales Representative,6.43,3,66,8,Obese,160/84,85,6381,Sleep Apnea
+100,Male,29,Nurse,7.96,8,80,4,Normal Weight,139/72,69,8504,None
+373,Female,32,Sales Representative,5.57,6,27,8,Overweight,160/87,79,6008,Sleep Apnea
+88,Male,34,Sales Representative,7.39,9,66,4,Normal,154/78,69,7624,None
+331,Male,51,Nurse,6.6,5,38,7,Overweight,160/86,68,6125,Sleep Apnea
+215,Male,41,Scientist,7.65,8,60,5,Overweight,142/73,67,8607,None
+122,Male,20,Accountant,7.25,9,51,4,Normal,150/72,65,10272,None
+400,Female,49,Software Engineer,6.02,5,61,9,Normal,159/87,78,7924,
+21,Female,23,Sales Representative,6.88,8,79,3,Normal Weight,151/73,57,8304,None
+189,Male,40,Accountant,6.73,7,67,5,Normal,145/82,65,9312,None
+72,Male,33,Sales Representative,6.88,8,58,3,Overweight,142/76,67,8792,None
+107,Female,33,Software Engineer,6.81,6,48,2,Normal Weight,144/77,62,10089,None
+271,Female,29,Teacher,5.88,6,61,6,Normal,153/87,72,8374,Insomnia
+349,Male,53,Teacher,6.18,5,45,5,Overweight,153/82,77,4026,Sleep Apnea
+103,Female,54,Software Engineer,8.19,8,60,3,Normal Weight,145/78,69,7302,None

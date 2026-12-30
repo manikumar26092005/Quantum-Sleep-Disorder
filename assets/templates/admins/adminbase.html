@@ -1,0 +1,166 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quantum Sleep Research | Admin Console</title>
+    <meta name="description" content="Administration workspace for the Quantum-Enhanced Sleep Disorder Prediction research platform">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg:#060916; --panel:#0b1020; --panel2:#0f1629; --line:rgba(148,163,184,.14);
+            --text:#edf5ff; --muted:#91a0b8; --cyan:#48d9ff; --violet:#9b7bff;
+            --green:#4ade80; --amber:#fbbf24; --danger:#fb7185;
+        }
+        *{box-sizing:border-box}
+        html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}
+        body{overflow-x:hidden}
+        .workspace-root{display:flex;min-height:100vh;background:
+            radial-gradient(circle at 75% 0%,rgba(72,217,255,.08),transparent 27%),
+            radial-gradient(circle at 35% 100%,rgba(155,123,255,.07),transparent 30%),var(--bg)}
+        .workspace-sidebar{width:270px;background:rgba(7,11,24,.96);border-right:1px solid var(--line);display:flex;flex-direction:column;
+            position:fixed;top:0;left:0;height:100vh;z-index:1000;backdrop-filter:blur(18px);transition:transform .3s ease}
+        .sidebar-brand{padding:1.35rem 1.35rem 1.2rem;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:.8rem}
+        .sidebar-brand-icon{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#07101c;
+            background:linear-gradient(135deg,var(--cyan),var(--violet));box-shadow:0 0 28px rgba(72,217,255,.18)}
+        .sidebar-brand-text{font-family:'Manrope',sans-serif;font-weight:800;font-size:.94rem;line-height:1.2;letter-spacing:-.02em}
+        .sidebar-brand-text small{display:block;font-size:.67rem;font-weight:500;color:var(--muted);margin-top:.22rem}
+        .sidebar-admin-pill{margin:1rem 1rem .7rem;padding:.78rem;border:1px solid rgba(72,217,255,.12);background:linear-gradient(135deg,rgba(72,217,255,.06),rgba(155,123,255,.06));border-radius:14px}
+        .sidebar-nav{flex:1;overflow-y:auto;padding:.6rem 1rem}
+        .sidebar-section-label{font-size:.62rem;text-transform:uppercase;letter-spacing:.13em;color:#60708a;font-weight:700;padding:0 .55rem;margin:1rem 0 .45rem}
+        .sidebar-section-label:first-child{margin-top:.35rem}
+        .sidebar-nav-link{display:flex;align-items:center;gap:.72rem;padding:.7rem .85rem;color:#8e9db5;text-decoration:none;border-radius:11px;font-size:.88rem;font-weight:600;transition:.2s;margin-bottom:.2rem;border:1px solid transparent}
+        .sidebar-nav-link:hover{color:var(--text);background:rgba(255,255,255,.035);border-color:var(--line)}
+        .sidebar-nav-link.active{color:#eafcff;background:linear-gradient(90deg,rgba(72,217,255,.12),rgba(155,123,255,.08));border-color:rgba(72,217,255,.16);box-shadow:inset 3px 0 0 var(--cyan)}
+        .sidebar-nav-link i{width:18px;text-align:center;font-size:.9rem}
+        .sidebar-footer{padding:1rem;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+        .workspace-main{margin-left:270px;flex:1;display:flex;flex-direction:column;min-height:100vh}
+        .workspace-topbar{background:rgba(6,9,22,.78);border-bottom:1px solid var(--line);backdrop-filter:blur(18px);padding:.85rem 2.2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:900}
+        .topbar-breadcrumb{display:flex;align-items:center;gap:.55rem;color:var(--muted);font-size:.82rem}
+        .topbar-breadcrumb span:last-child{color:#d9e6f6;font-weight:600}
+        .workspace-content{flex:1;padding:2.15rem 2.4rem;background:linear-gradient(180deg,rgba(15,22,41,.28),rgba(6,9,22,.05))}
+        .workspace-footer{background:#070b18;border-top:1px solid var(--line);padding:.9rem 2.4rem;color:#65758d;font-size:.72rem;display:flex;justify-content:space-between;gap:1rem}
+        .sidebar-toggle{display:none;background:none;border:0;color:var(--text);font-size:1.15rem;padding:.4rem}
+        .glass-card{background:linear-gradient(145deg,rgba(15,22,41,.92),rgba(9,14,29,.86));border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 55px rgba(0,0,0,.22)}
+        .page-title{font-family:'Manrope',sans-serif;font-size:clamp(1.55rem,2.4vw,2.25rem);font-weight:800;letter-spacing:-.045em;margin:0}
+        .eyebrow{font-size:.66rem;text-transform:uppercase;letter-spacing:.16em;color:var(--cyan);font-weight:800}
+        .muted{color:var(--muted)}
+        .chip{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:999px;padding:.32rem .65rem;color:#a9bad0;background:rgba(255,255,255,.025);font-size:.7rem;font-weight:600}
+        .metric-card{height:100%;padding:1.2rem;border-radius:18px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(17,25,45,.92),rgba(8,13,28,.9));position:relative;overflow:hidden}
+        .metric-card:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;right:-55px;top:-55px;background:rgba(72,217,255,.07)}
+        .metric-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:#7f90a8;font-weight:700}
+        .metric-value{font-family:'Manrope',sans-serif;font-size:1.8rem;font-weight:800;margin:.25rem 0}
+        .metric-note{font-size:.72rem;color:#7788a0}
+        .section-title{font-family:'Manrope',sans-serif;font-size:1rem;font-weight:800;letter-spacing:-.02em}
+        .section-sub{font-size:.75rem;color:var(--muted)}
+        .feature-box{border:1px solid var(--line);background:rgba(255,255,255,.018);border-radius:15px;padding:1rem;height:100%}
+        .feature-icon{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(72,217,255,.08);color:var(--cyan)}
+        .flow-line{height:2px;flex:1;background:linear-gradient(90deg,rgba(72,217,255,.35),rgba(155,123,255,.35));position:relative}
+        .flow-node{min-width:112px;text-align:center;padding:.75rem .55rem;border:1px solid rgba(72,217,255,.14);background:rgba(72,217,255,.045);border-radius:13px}
+        .flow-node strong{display:block;font-size:.75rem}.flow-node span{display:block;color:#70819b;font-size:.62rem;margin-top:.2rem}
+        .quantum-orb{width:150px;height:150px;border:1px solid rgba(72,217,255,.25);border-radius:50%;position:relative;display:flex;align-items:center;justify-content:center}
+        .quantum-orb:before,.quantum-orb:after{content:"";position:absolute;border:1px solid rgba(155,123,255,.3);border-radius:50%;inset:22px;transform:rotate(55deg)}
+        .quantum-orb:after{inset:39px;transform:rotate(-35deg);border-color:rgba(72,217,255,.35)}
+        .orb-core{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--violet));box-shadow:0 0 30px rgba(72,217,255,.3)}
+        .data-table{width:100%;border-collapse:separate;border-spacing:0}
+        .data-table th{padding:.75rem .8rem;color:#6f8099;font-size:.64rem;text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid var(--line)}
+        .data-table td{padding:.82rem .8rem;color:#aab8cb;font-size:.8rem;border-bottom:1px solid rgba(148,163,184,.08)}
+        .data-table tr:last-child td{border-bottom:0}
+        .status{display:inline-flex;align-items:center;gap:.35rem;border-radius:999px;padding:.3rem .6rem;font-size:.68rem;font-weight:700}
+        .status.waiting{color:#fcd34d;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.14)}
+        .status.active{color:#86efac;background:rgba(74,222,128,.08);border:1px solid rgba(74,222,128,.14)}
+        .btn-quantum{border:1px solid rgba(72,217,255,.25);background:rgba(72,217,255,.07);color:#b9f3ff;border-radius:11px;padding:.55rem .85rem;font-size:.76rem;font-weight:700;text-decoration:none}
+        .btn-quantum:hover{color:white;background:rgba(72,217,255,.12)}
+        .animate-fade-in{animation:fade .45s ease both}.animate-slide-up{animation:up .5s ease both}
+        @keyframes fade{from{opacity:0}to{opacity:1}} @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+        @media(max-width:992px){.workspace-sidebar{transform:translateX(-100%)}.workspace-sidebar.open{transform:translateX(0)}.workspace-main{margin-left:0}.sidebar-toggle{display:block}.workspace-content{padding:1.35rem}.workspace-topbar{padding:.8rem 1rem}.workspace-footer{padding:.8rem 1rem;flex-direction:column}}
+    </style>
+</head>
+<body>
+<div class="workspace-root">
+    <aside class="workspace-sidebar" id="adminSidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-brand-icon"><i class="fa-solid fa-atom"></i></div>
+            <div class="sidebar-brand-text">Quantum Sleep Research<small>Admin Research Console</small></div>
+        </div>
+
+        <div class="sidebar-admin-pill">
+            <div class="d-flex align-items-center gap-2">
+                <div style="width:32px;height:32px;background:linear-gradient(135deg,#48d9ff,#9b7bff);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                    <i class="fa-solid fa-user-tie" style="font-size:.8rem;color:#06101b;"></i>
+                </div>
+                <div>
+                    <div style="font-size:.8rem;font-weight:700;color:#edf5ff;">Administrator</div>
+                    <div style="font-size:.68rem;color:#70dff8;">Research oversight</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NAVIGATION KEPT AS PROVIDED -->
+        <nav class="sidebar-nav">
+            <div class="sidebar-section-label">Oversight</div>
+            <a class="sidebar-nav-link {% if request.resolver_match.url_name == 'AdminHome' %}active{% endif %}" href="{% url 'AdminHome' %}">
+                <i class="fa-solid fa-gauge-high"></i> Dashboard
+            </a>
+            <div class="sidebar-section-label">Management</div>
+            <a class="sidebar-nav-link {% if request.resolver_match.url_name == 'RegisterUsersView' %}active{% endif %}" href="{% url 'RegisterUsersView' %}">
+                <i class="fa-solid fa-users"></i> Researcher Accounts
+            </a>
+            <div class="sidebar-section-label">Session</div>
+            <a class="sidebar-nav-link" href="{% url 'index' %}">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div style="display:flex;align-items:center;gap:.5rem;">
+                <span style="width:7px;height:7px;background:#4ade80;border-radius:50%;display:inline-block;box-shadow:0 0 10px rgba(74,222,128,.5);"></span>
+                <span style="font-size:.72rem;color:#8393ab;">Research system</span>
+            </div>
+            <span style="font-size:.67rem;color:#4f6078;">QML / 2026</span>
+        </div>
+    </aside>
+
+    <div class="workspace-main">
+        <div class="workspace-topbar">
+            <div class="d-flex align-items-center gap-3">
+                <button class="sidebar-toggle" onclick="document.getElementById('adminSidebar').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
+                <div class="topbar-breadcrumb">
+                    <i class="fa-solid fa-atom" style="color:var(--cyan)"></i><span style="color:#44536b">/</span><span>Quantum Sleep Disorder Research</span>
+                </div>
+            </div>
+            <div class="chip"><i class="fa-solid fa-shield-halved"></i> Admin workspace</div>
+        </div>
+
+        {% if messages %}
+        <div style="padding:1rem 2.4rem 0;">
+            {% for message in messages %}
+            <div class="alert alert-dismissible fade show" role="alert" style="background:#0e1729;border:1px solid var(--line);border-radius:13px;color:#eaf2fb;">
+                <i class="fa-solid {% if 'success' in message.tags %}fa-circle-check text-success{% elif 'error' in message.tags %}fa-circle-exclamation text-danger{% else %}fa-circle-info text-info{% endif %} me-2"></i>
+                {{ message }}<button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert"></button>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <div class="workspace-content">{% block contents %}{% endblock %}</div>
+
+        <div class="workspace-footer">
+            <span>Quantum-Enhanced Sleep Disorder Prediction • VQC • QSVM • Hybrid Quantum-Classical Research</span>
+            <span>&copy; 2026 Research Platform</span>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener('click',function(e){
+ const sidebar=document.getElementById('adminSidebar');
+ if(window.innerWidth<992 && sidebar.classList.contains('open') && !sidebar.contains(e.target) && !e.target.closest('.sidebar-toggle')) sidebar.classList.remove('open');
+});
+</script>
+</body>
+</html>

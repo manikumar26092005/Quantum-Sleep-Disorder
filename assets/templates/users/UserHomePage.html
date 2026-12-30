@@ -1,0 +1,155 @@
+{% extends 'users/userbase.html' %}
+{% block contents %}
+<style>
+    .research-hero{position:relative;overflow:hidden;border:1px solid rgba(34,211,238,.16);border-radius:20px;padding:2rem;background:linear-gradient(135deg,rgba(15,29,49,.98),rgba(8,18,33,.98));box-shadow:0 20px 60px rgba(0,0,0,.2);}
+    .research-hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid rgba(34,211,238,.10);border-radius:50%;right:-100px;top:-170px;box-shadow:0 0 0 35px rgba(167,139,250,.025),0 0 0 70px rgba(34,211,238,.02);}
+    .eyebrow{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#67e8f9;font-weight:800;}
+    .research-title{font-family:'Outfit',sans-serif;font-weight:800;font-size:clamp(1.7rem,3vw,2.55rem);line-height:1.08;margin:.4rem 0 .75rem;}
+    .research-muted{color:#8ea4bd;font-size:.86rem;line-height:1.65;}
+    .research-card{height:100%;border:1px solid rgba(103,232,249,.12);border-radius:16px;background:rgba(11,23,40,.88);padding:1.25rem;}
+    .metric{font-family:'Outfit',sans-serif;font-weight:800;font-size:1.55rem;}
+    .metric-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:#71879e;}
+    .section-title{font-family:'Outfit',sans-serif;font-weight:750;font-size:1.05rem;}
+    .mini-step{border:1px solid rgba(103,232,249,.12);background:rgba(255,255,255,.018);border-radius:12px;padding:1rem;height:100%;}
+    .step-no{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;background:rgba(34,211,238,.10);color:#67e8f9;}
+    .result-bar{height:10px;border-radius:999px;background:#17263a;overflow:hidden;}
+    .result-fill{height:100%;border-radius:999px;}
+    .pill{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .65rem;border-radius:999px;font-size:.68rem;border:1px solid rgba(103,232,249,.13);color:#a8bdd1;background:rgba(255,255,255,.025);}
+    .feature-chip{padding:.55rem .7rem;border-radius:10px;background:rgba(167,139,250,.06);border:1px solid rgba(167,139,250,.13);font-size:.74rem;color:#b9c9da;}
+</style>
+
+<div class="research-hero mb-4">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-8 position-relative" style="z-index:2;">
+            <div class="eyebrow"><i class="fa-solid fa-atom me-2"></i>Quantum Machine Learning Research</div>
+            <h1 class="research-title">Quantum-Enhanced Sleep Disorder Prediction</h1>
+            <p class="research-muted mb-3">
+                A hybrid quantum-classical framework for predicting <strong style="color:#eef6ff;">Insomnia</strong>,
+                <strong style="color:#eef6ff;">Sleep Apnea</strong>, and <strong style="color:#eef6ff;">None</strong>
+                using sleep, lifestyle, demographic, and physiological features.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+                <span class="pill"><i class="fa-solid fa-database"></i> 400 entries</span>
+                <span class="pill"><i class="fa-solid fa-layer-group"></i> 13 attributes</span>
+                <span class="pill"><i class="fa-solid fa-shuffle"></i> SMOTE balanced</span>
+                <span class="pill"><i class="fa-solid fa-atom"></i> VQC / QSVM</span>
+            </div>
+        </div>
+        <div class="col-lg-4 position-relative" style="z-index:2;">
+            <div class="research-card" style="background:rgba(34,211,238,.035);">
+                <div class="metric-label mb-2">Reported optimized QSVC accuracy</div>
+                <div class="metric" style="color:#67e8f9;font-size:2.4rem;">81.00%</div>
+                <div class="research-muted" style="font-size:.75rem;">vs 72.73% Classical SVM</div>
+                <div class="mt-3"><span class="pill" style="color:#6ee7b7;border-color:rgba(52,211,153,.2);"><i class="fa-solid fa-arrow-up"></i> +8.27% quantum advantage</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-sm-6 col-xl-3"><div class="research-card"><div class="metric-label">Dataset</div><div class="metric" style="color:#38bdf8;">400</div><div class="research-muted" style="font-size:.72rem;">Sleep Health &amp; Lifestyle records</div></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="research-card"><div class="metric-label">Input Features</div><div class="metric" style="color:#a78bfa;">13</div><div class="research-muted" style="font-size:.72rem;">demographic, behavioral &amp; physiological</div></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="research-card"><div class="metric-label">Diagnostic Classes</div><div class="metric" style="color:#34d399;">3</div><div class="research-muted" style="font-size:.72rem;">None, Insomnia, Sleep Apnea</div></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="research-card"><div class="metric-label">Balanced Samples / Class</div><div class="metric" style="color:#fbbf24;">219</div><div class="research-muted" style="font-size:.72rem;">after SMOTE balancing</div></div></div>
+</div>
+
+<div class="research-card mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div><div class="eyebrow">System Flow</div><div class="section-title mt-1">Hybrid Quantum-Classical Prediction Pipeline</div></div>
+        <span class="pill"><i class="fa-solid fa-diagram-project"></i> Research Architecture</span>
+    </div>
+    <div class="row g-3">
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">01</div><b>Dataset</b><div class="research-muted" style="font-size:.7rem;">Sleep &amp; lifestyle records</div></div></div>
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">02</div><b>Preprocess</b><div class="research-muted" style="font-size:.7rem;">Cleaning, encoding, scaling, outlier removal</div></div></div>
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">03</div><b>SMOTE</b><div class="research-muted" style="font-size:.7rem;">Balance the three target classes</div></div></div>
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">04</div><b>VQC</b><div class="research-muted" style="font-size:.7rem;">Parameterized quantum circuit</div></div></div>
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">05</div><b>QSVM</b><div class="research-muted" style="font-size:.7rem;">Quantum kernel classification</div></div></div>
+        <div class="col-md-2"><div class="mini-step"><div class="step-no mb-2">06</div><b>Prediction</b><div class="research-muted" style="font-size:.7rem;">Three-class disorder output</div></div></div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-7">
+        <div class="research-card">
+            <div class="eyebrow">Data Preparation</div>
+            <div class="section-title mt-1 mb-3">Preprocessing &amp; Feature Engineering</div>
+            <div class="row g-2">
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-broom me-2"></i>Missing-value imputation</div></div>
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-code me-2"></i>Label / one-hot encoding</div></div>
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-scale-balanced me-2"></i>Min-Max normalization</div></div>
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-filter-circle-xmark me-2"></i>Z-score / IQR outlier removal</div></div>
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-user-group me-2"></i>Age Group feature</div></div>
+                <div class="col-sm-6"><div class="feature-chip"><i class="fa-solid fa-person-running me-2"></i>Activity Range feature</div></div>
+            </div>
+            <div class="mt-3 p-3" style="border-radius:12px;background:rgba(251,191,36,.045);border:1px solid rgba(251,191,36,.12);">
+                <div class="d-flex align-items-center gap-2 mb-1"><i class="fa-solid fa-scale-balanced" style="color:#fbbf24;"></i><b style="font-size:.8rem;">SMOTE balancing</b></div>
+                <div class="research-muted" style="font-size:.72rem;">Original distribution: None 219, Sleep Apnea 78, Insomnia 77. After SMOTE, each class contains 219 samples.</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-5">
+        <div class="research-card h-100">
+            <div class="eyebrow">Diagnostic Target</div>
+            <div class="section-title mt-1 mb-3">Three-Class Prediction</div>
+            <div class="d-flex flex-column gap-3">
+                <div><div class="d-flex justify-content-between mb-1"><span>None</span><span style="color:#67e8f9;">No disorder</span></div><div class="result-bar"><div class="result-fill" style="width:100%;background:#22d3ee;"></div></div></div>
+                <div><div class="d-flex justify-content-between mb-1"><span>Sleep Apnea</span><span style="color:#a78bfa;">Disorder</span></div><div class="result-bar"><div class="result-fill" style="width:82%;background:#8b5cf6;"></div></div></div>
+                <div><div class="d-flex justify-content-between mb-1"><span>Insomnia</span><span style="color:#6ee7b7;">Disorder</span></div><div class="result-bar"><div class="result-fill" style="width:80%;background:#34d399;"></div></div></div>
+            </div>
+            <div class="research-muted mt-3" style="font-size:.7rem;">The study treats this as a multi-class classification problem and emphasizes macro-averaged Precision, Recall and F1-Score.</div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-6">
+        <div class="research-card h-100">
+            <div class="eyebrow">Quantum Model</div>
+            <div class="section-title mt-1">Variational Quantum Classifier (VQC)</div>
+            <ol class="research-muted mt-3 mb-0 ps-3" style="font-size:.76rem;">
+                <li class="mb-2">Encode classical data such as sleep duration and stress level into quantum states.</li>
+                <li class="mb-2">Process the encoded data through parameterized quantum gates.</li>
+                <li class="mb-2">Optimize parameters using a classical optimizer / gradient descent.</li>
+                <li>Decode the quantum output into classical predictions.</li>
+            </ol>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="research-card h-100">
+            <div class="eyebrow">Quantum Kernel Model</div>
+            <div class="section-title mt-1">Quantum Support Vector Machine (QSVM)</div>
+            <ol class="research-muted mt-3 mb-0 ps-3" style="font-size:.76rem;">
+                <li class="mb-2">Apply quantum feature mapping to transform classical inputs into quantum states.</li>
+                <li class="mb-2">Compute inner products between quantum states to form a quantum kernel matrix.</li>
+                <li>Train a classical SVM using the quantum kernel for classification.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="research-card mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div><div class="eyebrow">Results</div><div class="section-title mt-1">Classical SVM vs Optimized QSVC</div></div>
+        <span class="pill"><i class="fa-solid fa-chart-column"></i> Test subset</span>
+    </div>
+    <div class="row g-4 align-items-end">
+        <div class="col-md-5"><div class="d-flex justify-content-between mb-2"><b style="font-size:.82rem;">Classical SVM</b><b style="color:#94a3b8;">72.73%</b></div><div class="result-bar"><div class="result-fill" style="width:72.73%;background:linear-gradient(90deg,#38bdf8,#0ea5e9);"></div></div></div>
+        <div class="col-md-5"><div class="d-flex justify-content-between mb-2"><b style="font-size:.82rem;">Optimized QSVC</b><b style="color:#c4b5fd;">81.00%</b></div><div class="result-bar"><div class="result-fill" style="width:81%;background:linear-gradient(90deg,#8b5cf6,#a78bfa);"></div></div></div>
+        <div class="col-md-2 text-md-center"><div class="metric" style="color:#34d399;">+8.27%</div><div class="metric-label">Quantum Advantage</div></div>
+    </div>
+</div>
+
+<div class="research-card">
+    <div class="row align-items-center g-3">
+        <div class="col-lg-8">
+            <div class="eyebrow">Continue Research</div>
+            <div class="section-title mt-1">Run the study workflow</div>
+            <div class="research-muted mt-1" style="font-size:.75rem;">Use the existing research modules to preprocess data, perform quantum feature encoding, and execute the learning workflow.</div>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+            <a href="#" class="btn btn-primary-custom btn-sm me-2"><i class="fa-solid fa-filter me-1"></i> Preprocess</a>
+            <a href="#" class="btn btn-sm" style="border:1px solid rgba(167,139,250,.25);color:#c4b5fd;background:rgba(167,139,250,.06);"><i class="fa-solid fa-atom me-1"></i> Quantum Encode</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
